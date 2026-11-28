@@ -1034,9 +1034,9 @@
     "new_last_7_days": 29
   },
   "2026-11-28": {
-    "total": 150,
+    "total": 159,
     "by_bucket": {
-      "Consulting": 29,
+      "Consulting": 38,
       "Legal": 49,
       "Policy": 39,
       "Communications": 33
@@ -1049,6 +1049,7 @@
       "Burson": 1,
       "Anthropic": 43,
       "OpenAI": 31,
+      "Microsoft": 9,
       "ElevenLabs": 15,
       "Mozilla": 2,
       "Cohere": 7,
@@ -1057,9 +1058,9 @@
       "Future of Life Institute": 3
     },
     "by_region": {
-      "US": 119,
-      "International": 31
+      "US": 120,
+      "International": 39
     },
-    "new_last_7_days": 17
+    "new_last_7_days": 18
   }
 }
