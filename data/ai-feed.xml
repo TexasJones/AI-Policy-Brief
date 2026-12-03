@@ -1,5 +1,47 @@
 <?xml version="1.0" ?>
-<jobs generated="2026-12-02T06:28:43Z" count="141">
+<jobs generated="2026-12-03T10:56:12Z" count="139">
+  <job>
+    <job_id>greenhouse-anthropic-5498556008</job_id>
+    <title>External Affairs, US Federal</title>
+    <company>Anthropic</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Communications</bucket>
+    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5498556008</apply_url>
+    <office_location>Washington, DC</office_location>
+    <region>US</region>
+    <date_posted>2026-12-02</date_posted>
+    <age_days>1</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;We are looking for a Federal Affairs professional to drive public policy outcomes that advance Anthropic's mission of helping the world safely make the…</description>
+  </job>
+  <job>
+    <job_id>greenhouse-anthropic-5435343008</job_id>
+    <title>State and Local Affairs Lead, Midwest</title>
+    <company>Anthropic</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Policy</bucket>
+    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5435343008</apply_url>
+    <office_location>Remote-Friendly, United States</office_location>
+    <region>US</region>
+    <date_posted>2026-12-02</date_posted>
+    <age_days>1</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;We are looking for a State and Local Affairs Lead to lead Anthropic's engagement with state and local governments across the Midwestern United States,…</description>
+  </job>
+  <job>
+    <job_id>greenhouse-anthropic-5274117008</job_id>
+    <title>Legal Program Manager, Compute &amp; Infrastructure</title>
+    <company>Anthropic</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Legal</bucket>
+    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5274117008</apply_url>
+    <office_location>San Francisco, CA | Seattle, WA</office_location>
+    <region>US</region>
+    <date_posted>2026-12-02</date_posted>
+    <age_days>1</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic is seeking an exceptional Legal Program Manager to serve as the operational backbone of contracting for the Compute and Infrastructure team.…</description>
+  </job>
   <job>
     <job_id>greenhouse-anthropic-5498412008</job_id>
     <title>Community Engagement Manager, Data Centers (Ohio)</title>
@@ -10,7 +52,7 @@
     <office_location>Remote-Friendly (Travel Required), United States</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic is building AI systems that will shape the trajectory of one of the most consequential technologies in human history. That work requires physical…</description>
   </job>
@@ -24,7 +66,7 @@
     <office_location>Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As the Product Policy Manager for Product Risk, you will play a crucial role in setting and executing the Safeguards team’s approach to assessing…</description>
   </job>
@@ -38,7 +80,7 @@
     <office_location>San Francisco, CA; Seattle, WA</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic's Responsible Deployment Policy team within Safeguards determines who can access which model capabilities, under what conditions, and with…</description>
   </job>
@@ -52,7 +94,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a Commercial Counsel at Anthropic, you'll join our dynamic legal team supporting cutting-edge AI initiatives at the forefront of technological…</description>
   </job>
@@ -66,7 +108,7 @@
     <office_location>Victoria, Australia | Remote-Friendly, Australia</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic is building AI systems that will shape the trajectory of one of the most consequential technologies in human history. That work requires physical…</description>
   </job>
@@ -80,7 +122,7 @@
     <office_location>San Francisco, CA | New York City, NY | Seattle, WA</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As Commercial Counsel, GTM Strategic Alliances at Anthropic, you'll lead legal strategy for some of our largest and most complex customer relationships.…</description>
   </job>
@@ -94,7 +136,7 @@
     <office_location>San Francisco, CA | New York City, NY | Washington, DC</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic's Integrity &amp;amp; Compliance team helps the company meet its legal and regulatory obligations as our products, customers, and global footprint…</description>
   </job>
@@ -108,7 +150,7 @@
     <office_location>Alberta, CAN | Remote-Friendly, Canada</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic is building AI systems that will shape the trajectory of one of the most consequential technologies in human history. That work requires physical…</description>
   </job>
@@ -122,7 +164,7 @@
     <office_location>Singapore</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;We are looking for an experienced Singapore-based Public Policy expert to lead Anthropic’s policy engagement in Singapore and across the region. In this…</description>
   </job>
@@ -136,7 +178,7 @@
     <office_location>Canberra, Australia</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;We are looking for an experienced National Security practitioner to guide our strategic engagements with Asia-Pacific national security and intelligence…</description>
   </job>
@@ -150,7 +192,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;We are looking for a hands-on Legal Specialist (Law Enforcement) to join our Litigation, Regulatory &amp;amp; Policy team at Anthropic. In this role, you…</description>
   </job>
@@ -164,7 +206,7 @@
     <office_location>San Francisco, CA; Washington, DC</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;We’re hiring a strategic advisor to join the Strategic Advisory team within Policy Advocacy, part of Anthropic’s Public Policy team. This is an individual contributor…</description>
   </job>
@@ -178,7 +220,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;As the Content Strategy Lead for Executive Programs, you will own what Anthropic brings to the table when we sit down with senior leaders from our most strategic…</description>
   </job>
@@ -192,7 +234,7 @@
     <office_location>San Francisco, CA | Seattle, WA</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic is looking for a Contracts Manager to support our commercial and technology transactions. You'll partner with our GTM teams on enterprise…</description>
   </job>
@@ -206,7 +248,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;As a Web Strategy Lead at Anthropic, you will build and own the strategy and roadmap for claude.com and anthropic.com, turning our websites into our strongest…</description>
   </job>
@@ -220,7 +262,7 @@
     <office_location>San Francisco, CA</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As Product Counsel, you will be a hands-on legal partner to the teams building Claude for consumers and businesses. You'll work across Claude's apps,…</description>
   </job>
@@ -234,7 +276,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;We are looking for an experienced securities lawyer to join the Corporate Legal team as Corporate Counsel, Public Company Reporting &amp;amp; Governance. In…</description>
   </job>
@@ -248,7 +290,7 @@
     <office_location>San Francisco, CA</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;As a Communications Manager at Anthropic, you will bring The Anthropic Institute's research to the world. The Institute works to advance the public conversation around…</description>
   </job>
@@ -262,7 +304,7 @@
     <office_location>Bangalore, India</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a Regional Research Economist at Anthropic, you will collaborate with governments, academia, industry, and civil society in your region to measure…</description>
   </job>
@@ -276,7 +318,7 @@
     <office_location>Tokyo, Japan</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a Regional Research Economist at Anthropic, you will collaborate with governments, academia, industry, and civil society in your region to measure…</description>
   </job>
@@ -290,7 +332,7 @@
     <office_location>Seoul, South Korea</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a Regional Research Economist at Anthropic, you will collaborate with governments, academia, industry, and civil society in your region to measure…</description>
   </job>
@@ -304,7 +346,7 @@
     <office_location>Sydney, Australia</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a Regional Research Economist at Anthropic, you will collaborate with governments, academia, industry, and civil society in your region to measure…</description>
   </job>
@@ -318,7 +360,7 @@
     <office_location>Remote-Friendly, United States</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic is building AI systems that will shape the trajectory of one of the most consequential technologies in human history. That work requires physical…</description>
   </job>
@@ -332,7 +374,7 @@
     <office_location>Remote-Friendly, United States</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic is building AI systems that will shape the trajectory of one of the most consequential technologies in human history. That work requires physical…</description>
   </job>
@@ -346,7 +388,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;AI has the power to dramatically accelerate the pace of scientific discovery and the development of healthcare interventions. Alongside the models and tools we build for…</description>
   </job>
@@ -360,7 +402,7 @@
     <office_location>San Francisco, CA | New York City, NY | Washington, DC</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a Program Manager on Anthropic's Safeguards team, you'll help make sure we meet our obligations under AI safety laws and regulations around the…</description>
   </job>
@@ -374,7 +416,7 @@
     <office_location>Remote-Friendly, United States</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic is building AI systems that will shape the trajectory of one of the most consequential technologies in human history. That work requires physical…</description>
   </job>
@@ -388,7 +430,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the Role&lt;/h2&gt; &lt;p&gt;We're seeking a strategic communications professional to join our team and drive messaging for Anthropic’s Safeguards (Trust &amp;amp; Safety) work, with a focus on making…</description>
   </job>
@@ -402,7 +444,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;We're seeking an experienced Policy Communications Manager to help drive external communications for our security, governance, and responsible scaling programs, and…</description>
   </job>
@@ -416,7 +458,7 @@
     <office_location>San Francisco, CA</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic is seeking an Internal Communications Manager to serve as a dedicated communications partner to our Product organization.&lt;/p&gt; &lt;p&gt;Internal communications at…</description>
   </job>
@@ -430,7 +472,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic is seeking an Internal Communications Manager to serve as a dedicated communications partner to our go-to-market (GTM) organization – the…</description>
   </job>
@@ -444,7 +486,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic's legal team operates at the frontier of some of the most consequential legal and regulatory questions of our time — from landmark copyright matters to…</description>
   </job>
@@ -458,23 +500,9 @@
     <office_location>San Francisco, CA</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;We are seeking an experienced public opinion researcher to build and expand Anthropic's in-house polling and research function. This role will be…</description>
-  </job>
-  <job>
-    <job_id>greenhouse-anthropic-5434795008</job_id>
-    <title>Commercial Counsel, Hardware</title>
-    <company>Anthropic</company>
-    <employer_type>AI organization</employer_type>
-    <bucket>Legal</bucket>
-    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5434795008</apply_url>
-    <office_location>San Francisco, CA</office_location>
-    <region>US</region>
-    <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
-    <source>greenhouse</source>
-    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Hardware is becoming critical to how AI gets built, and the legal questions are as new as the technology. We're hiring a Commercial Counsel, Hardware to help Anthropic's…</description>
   </job>
   <job>
     <job_id>greenhouse-anthropic-5432000008</job_id>
@@ -486,7 +514,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Join Anthropic's Commercial Legal team as a Technical AI implementation specialist, where you'll be responsible for leveraging Claude and other…</description>
   </job>
@@ -500,7 +528,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic is seeking a Privacy Counsel to join our Legal team. You'll counsel on complex privacy issues and build the processes and programs that…</description>
   </job>
@@ -514,7 +542,7 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a member of the Research Legal team, you'll advise on legal topics across the full lifecycle of building and studying frontier AI models: data…</description>
   </job>
@@ -528,7 +556,7 @@
     <office_location>San Francisco, CA</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;We are seeking an experienced IP Counsel to help protect some of the world's fastest-growing technology brands. In this role, you will share ownership of Anthropic's…</description>
   </job>
@@ -542,7 +570,7 @@
     <office_location>San Francisco, CA | New York City, NY | Washington, DC</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic's Safeguards organization builds the policies, evaluations, and enforcement systems that define and hold the limits on how Claude can be used. In this role,…</description>
   </job>
@@ -556,7 +584,7 @@
     <office_location>Austin, TX | Remote-Friendly, United States</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic is building AI systems that will shape the trajectory of one of the most consequential technologies in human history. That work requires physical…</description>
   </job>
@@ -570,23 +598,9 @@
     <office_location>San Francisco, CA | New York City, NY</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2 class=&quot;heading&quot;&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;We're looking for a Commercial Counsel, SPARC (Safety, Policy, and Research Contracts) to join our legal team at the forefront of…</description>
-  </job>
-  <job>
-    <job_id>greenhouse-anthropic-5274117008</job_id>
-    <title>Legal Program Manager, Compute &amp; Infrastructure</title>
-    <company>Anthropic</company>
-    <employer_type>AI organization</employer_type>
-    <bucket>Legal</bucket>
-    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5274117008</apply_url>
-    <office_location>San Francisco, CA | Seattle, WA</office_location>
-    <region>US</region>
-    <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
-    <source>greenhouse</source>
-    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic is seeking an exceptional Legal Program Manager to serve as the operational backbone of contracting for the Compute and Infrastructure team.…</description>
   </job>
   <job>
     <job_id>greenhouse-anthropic-5264820008</job_id>
@@ -598,7 +612,7 @@
     <office_location>London, UK</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2 class=&quot;heading&quot;&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic is seeking a Contracts Manager to join our team in London. Embedded within our in-region commercial and legal operations,…</description>
   </job>
@@ -612,7 +626,7 @@
     <office_location>Singapore</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a Regional Research Economist at Anthropic, you will work to collaborate with governments, academia, industry, and civil society in your region to…</description>
   </job>
@@ -626,7 +640,7 @@
     <office_location>London, UK</office_location>
     <region>International</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a Regional Research Economist at Anthropic, you will work to collaborate with governments, academia, industry, and civil society in your region to…</description>
   </job>
@@ -640,7 +654,7 @@
     <office_location>London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h1&gt;&lt;strong&gt;Anthropic Fellows Program overview&lt;/strong&gt;&lt;/h1&gt; &lt;p&gt;The Anthropic Fellows Program is designed to foster AI research and engineering talent. We provide funding and mentorship to…</description>
   </job>
@@ -654,7 +668,7 @@
     <office_location>San Francisco, CA | New York City, NY | Seattle, WA</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;We're looking for a Commercial Counsel, GTM to join our legal team at the forefront of shaping how cutting-edge AI technology reaches users,…</description>
   </job>
@@ -668,7 +682,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI's Legal team plays a crucial role in furthering OpenAI's mission by tackling innovative, fundamental legal issues in AI. If you're passionate about doing significant and unique work with technology lawyers, this team is for you. The team comprises professionals from diverse fields, including technology, AI, privacy, IP, corporate, employment, tax law, regulatory, and litigation. About the Role As a Threat Operations Specialist, you’ll work side-by-side with our Security &amp; Investigations Legal counsel and Violence Risk &amp; Legal Response Lead to triage legal process,…</description>
   </job>
@@ -682,7 +696,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-12-01</date_posted>
-    <age_days>1</age_days>
+    <age_days>2</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI's Legal team plays a crucial role in furthering OpenAI's mission by tackling innovative, fundamental legal issues in AI. If you're passionate about doing significant and unique work with technology lawyers, this team is for you. The team comprises legal professionals from diverse fields, including technology, privacy, IP, corporate, cybersecurity, employment, tax, regulatory, and litigation. About the Role OpenAI seeks an experienced threat assessment professional to strengthen, evolve, and scale OpenAI’s approach to high-risk safety scenarios involving potential…</description>
   </job>
@@ -696,7 +710,7 @@
     <office_location>United States, Multiple Locations, Multiple Locations</office_location>
     <region>US</region>
     <date_posted>2026-11-30</date_posted>
-    <age_days>2</age_days>
+    <age_days>3</age_days>
     <source>eightfold</source>
     <description/>
   </job>
@@ -710,7 +724,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-30</date_posted>
-    <age_days>2</age_days>
+    <age_days>3</age_days>
     <source>ashby</source>
     <description>About the Role OpenAI is seeking a senior individual contributor to help shape and execute some of our most complex and high-impact commercial opportunities. As AI becomes increasingly important to how organizations operate, the ability to translate sophisticated products and commercial structures into clear, compelling customer narratives is a strategic advantage. In this role, you will serve as an embedded strategic partner to AMER account teams, with a particular focus on high-value, complex, and first-of-kind deals. You will work directly with sellers and cross-functional partners to lead…</description>
   </job>
@@ -724,7 +738,7 @@
     <office_location>Australia</office_location>
     <region>International</region>
     <date_posted>2026-11-30</date_posted>
-    <age_days>2</age_days>
+    <age_days>3</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -738,7 +752,7 @@
     <office_location>Berlin</office_location>
     <region>International</region>
     <date_posted>2026-11-29</date_posted>
-    <age_days>3</age_days>
+    <age_days>4</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
   </job>
@@ -752,7 +766,7 @@
     <office_location>United States</office_location>
     <region>US</region>
     <date_posted>2026-11-24</date_posted>
-    <age_days>8</age_days>
+    <age_days>9</age_days>
     <source>greenhouse</source>
     <description>&lt;h2&gt;&lt;strong&gt;About the Program&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;The &lt;strong&gt;Human Frontier Collective (HFC) &lt;/strong&gt;brings researchers and scientists together to tackle consequential problems in AI. In partnership with the &lt;strong&gt;Preparedness and Policy research team&lt;/strong&gt;, we are building a small cohort of researchers to work on the empirical foundations of AI safety.&lt;/p&gt; &lt;p&gt;The work includes thinking about various failure modes, evaluating whether safety controls hold up under pressure in realistic settings, and studying how AI agents (mis-)behave over long-horizon tasks. Residents take open research…</description>
   </job>
@@ -766,7 +780,7 @@
     <office_location>Canada; United Kingdom; United States</office_location>
     <region>US</region>
     <date_posted>2026-11-24</date_posted>
-    <age_days>8</age_days>
+    <age_days>9</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;The&amp;nbsp;&lt;strong&gt;Human Frontier Collective (HFC)&lt;/strong&gt;’s mission is to bring the world's best minds to shape the future of AI – because the future of AI depends not only on powerful models, but on the people who teach them to think.&amp;nbsp;We bring together researchers, academics, and domain leaders across 70+ fields – over 90% of members hold doctorates – to shape how frontier AI systems are built, evaluated, and governed. HFC members have since co-authored published work including &lt;em&gt;&lt;a href=&quot;https://arxiv.org/pdf/2604.10718&quot; target=&quot;_blank&quot;&gt;SciPredict&lt;/a&gt;&lt;/em&gt;, &lt;a…</description>
   </job>
@@ -780,7 +794,7 @@
     <office_location>Kuala Lumpur, Kuala Lumpur, Malaysia</office_location>
     <region>US</region>
     <date_posted>2026-11-24</date_posted>
-    <age_days>8</age_days>
+    <age_days>9</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h3&gt;&lt;strong&gt;Who we are:&lt;/strong&gt;&lt;/h3&gt; &lt;p&gt;Burson, part of WPP, is the global communications leader built to create value for clients through reputation. With highly specialized teams, industry-leading technologies and breakthrough creative, we help brands and businesses redefine reputation as a competitive advantage so they can lead today and into the future. When you work at Burson, you are part of a global community of lifelong learners who thrive at the edge of innovation.&lt;/p&gt; &lt;p&gt;WPP (LSE/NYSE: WPP) is the trusted growth partner for the world’s leading brands. We…</description>
   </job>
@@ -794,7 +808,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-24</date_posted>
-    <age_days>8</age_days>
+    <age_days>9</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI's Legal team works on the legal questions that arise from developing and deploying advanced AI. Our Security and Public Sector Legal team helps protect OpenAI's people, technology, and services and supports their safe and responsible use. We partner closely with technical and operational teams to provide clear advice, navigate sensitive matters, and build practical safeguards. About the Role We are seeking an Associate General Counsel to advise across national security, cybersecurity, and platform abuse investigations and help build the programs and processes that…</description>
   </job>
@@ -808,7 +822,7 @@
     <office_location>New York City</office_location>
     <region>US</region>
     <date_posted>2026-11-24</date_posted>
-    <age_days>8</age_days>
+    <age_days>9</age_days>
     <source>ashby</source>
     <description>About the team OpenAI’s Transformation Leads help customers rethink what their business could do with AI. We work with executives and Heads of AI to build business reinvention roadmaps. For this, we provide Leadership Advisory and Collaborative Design support, with the objective to secure and accelerate new business models, including process redesign and culture change. About the role You’ll manage our Transformation Leads in America East and personally advise senior customers in New York City. You’ll help a leadership team work through a business or cultural question and leave with a…</description>
   </job>
@@ -822,7 +836,7 @@
     <office_location>Munich, Germany</office_location>
     <region>International</region>
     <date_posted>2026-11-24</date_posted>
-    <age_days>8</age_days>
+    <age_days>9</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s Legal team plays a crucial role in advancing our mission by tackling innovative and fundamental legal issues in AI. The team includes professionals from diverse legal fields – technology, AI, infrastructure, privacy, IP, corporate, employment, tax, regulatory, and litigation – who collaborate closely with colleagues across the company. If you are passionate about being a technology lawyer working on cutting-edge challenges, you’ll thrive here. About the Role We are seeking an experienced commercial counsel to join our EMEA Commercial Legal team. You will support…</description>
   </job>
@@ -836,7 +850,7 @@
     <office_location>Washington, DC</office_location>
     <region>US</region>
     <date_posted>2026-11-23</date_posted>
-    <age_days>9</age_days>
+    <age_days>10</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;At Scale, we believe that AI will dramatically improve the world, and our mission is to accelerate the development of AI. As Scale continues to grow its Government Relations and Policy Insights function, we are looking for a US Policy and International Engagement lead to support our engagement with the US government and US-based diplomatic community.&lt;/p&gt; &lt;p&gt;The successful candidate will have experience engaging US Executive Branch and foreign officials, a history of driving policy and regulatory outcomes, and the ability to connect business objectives to policy wins.&amp;nbsp;&lt;/p&gt;…</description>
   </job>
@@ -850,7 +864,7 @@
     <office_location>Netherlands, Multiple Locations, Multiple Locations</office_location>
     <region>International</region>
     <date_posted>2026-11-23</date_posted>
-    <age_days>9</age_days>
+    <age_days>10</age_days>
     <source>eightfold</source>
     <description/>
   </job>
@@ -864,23 +878,9 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-23</date_posted>
-    <age_days>9</age_days>
+    <age_days>10</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s Legal team plays a crucial role in advancing our mission by tackling innovative and fundamental legal issues in AI. The team includes professionals with expertise spanning technology, AI, privacy, IP, corporate, employment, tax, regulatory, and litigation. If you’re passionate about meaningful and unique work as a technology lawyer, this team is for you. About the Role We are seeking an employment lawyer to help build the legal foundations for OpenAI’s next stage of growth. Working closely with our employment counsel team and colleagues across the company, you will…</description>
-  </job>
-  <job>
-    <job_id>ashby-elevenlabs-04d1c724-466a-4520-aea1-44aee822c14b</job_id>
-    <title>Commercial Counsel - Brazil</title>
-    <company>ElevenLabs</company>
-    <employer_type>AI organization</employer_type>
-    <bucket>Legal</bucket>
-    <apply_url>https://jobs.ashbyhq.com/ElevenLabs/04d1c724-466a-4520-aea1-44aee822c14b</apply_url>
-    <office_location>Brazil</office_location>
-    <region>International</region>
-    <date_posted>2026-11-23</date_posted>
-    <age_days>9</age_days>
-    <source>ashby</source>
-    <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
   <job>
     <job_id>ashby-elevenlabs-7758cdc5-b5c9-4a5c-8c80-11678f7cba9d</job_id>
@@ -892,7 +892,7 @@
     <office_location>United States</office_location>
     <region>US</region>
     <date_posted>2026-11-22</date_posted>
-    <age_days>10</age_days>
+    <age_days>11</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -906,7 +906,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-20</date_posted>
-    <age_days>12</age_days>
+    <age_days>13</age_days>
     <source>ashby</source>
     <description>About the Team Our Safety Systems team is at the forefront of OpenAI's mission to build and deploy safe AGI, driving our commitment to AI safety and fostering a culture of trust and transparency. Within Safety Systems, the Model Policy team works to ensure that increasingly capable models behave safely and reliably in real-world environments. We investigate emerging model failures, define the behavior models should exhibit instead, and develop the data, evaluations, monitoring, and safeguards needed to improve and validate that behavior. Our work connects alignment research with the practical…</description>
   </job>
@@ -920,7 +920,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-20</date_posted>
-    <age_days>12</age_days>
+    <age_days>13</age_days>
     <source>ashby</source>
     <description>About the Team The Model Policy team within OpenAI’s Safety Systems organization defines how increasingly capable AI models should behave in real-world settings. We turn research on emerging risks into model behavior policies, evaluations, and safeguards. About the Role As AI systems become more capable, the same advances that expand their legitimate uses can also lower barriers to harm. Emerging misuse risks range from AI assistance with conventional weapons development and the misuse of AI-enabled robotics to fraud, impersonation, and other forms of abuse that people can carry out at scale…</description>
   </job>
@@ -934,7 +934,7 @@
     <office_location>Remote US</office_location>
     <region>US</region>
     <date_posted>2026-11-19</date_posted>
-    <age_days>13</age_days>
+    <age_days>14</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt; &lt;div&gt; &lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media,…</description>
   </job>
@@ -948,7 +948,7 @@
     <office_location>India, Telangana, Hyderabad; India, Karnataka, Bangalore</office_location>
     <region>International</region>
     <date_posted>2026-11-19</date_posted>
-    <age_days>13</age_days>
+    <age_days>14</age_days>
     <source>eightfold</source>
     <description/>
   </job>
@@ -962,7 +962,7 @@
     <office_location>US - Remote</office_location>
     <region>US</region>
     <date_posted>2026-11-19</date_posted>
-    <age_days>13</age_days>
+    <age_days>14</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI, in close collaboration with our capital partners, is embarking on a journey to build the world’s most advanced AI infrastructure ecosystem. The Compute team is central to this mission, setting the core infra strategy and implementing this vision. From site selection to the buildout process, this team sits at the intersection of commercial, technical, strategy, and operations, interacting with teams and executives inside and outside of OpenAI. About the Role The Community Engagement Lead will be the primary bridge between OpenAI and the communities in the Southeast…</description>
   </job>
@@ -976,7 +976,7 @@
     <office_location>US - Remote</office_location>
     <region>US</region>
     <date_posted>2026-11-19</date_posted>
-    <age_days>13</age_days>
+    <age_days>14</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI, in close collaboration with our capital partners, is embarking on a journey to build the world’s most advanced AI infrastructure ecosystem. The Compute team is central to this mission, setting the core infra strategy and implementing this vision. From site selection to the buildout process, this team sits at the intersection of commercial, technical, strategy, and operations, interacting with teams and executives inside and outside of OpenAI. About the Role The Community Engagement Lead will be the primary bridge between OpenAI and the communities in Texas. This role…</description>
   </job>
@@ -990,7 +990,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-19</date_posted>
-    <age_days>13</age_days>
+    <age_days>14</age_days>
     <source>ashby</source>
     <description>About the Team Customer Education helps customers build the practical skills and confidence to use AI and OpenAI products safely and effectively. We bring together customer insight, learning and enablement expertise, product signals, and measurement to help organizations move from access to durable adoption. Within Customer Education, the Certification team helps individuals demonstrate competence for in-demand AI skills and helps customers and partners validate that their workforce has the skills they need to meet their AI-enabled business goals. Our work centers on the belief that learners…</description>
   </job>
@@ -1004,7 +1004,7 @@
     <office_location>Germany</office_location>
     <region>International</region>
     <date_posted>2026-11-19</date_posted>
-    <age_days>13</age_days>
+    <age_days>14</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1018,7 +1018,7 @@
     <office_location>London, UK</office_location>
     <region>International</region>
     <date_posted>2026-11-18</date_posted>
-    <age_days>14</age_days>
+    <age_days>15</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;At Scale, we believe that AI will dramatically improve the world, and our mission is to accelerate the development of AI. As Scale continues to grow its Government Relations and Policy Insights function, we are looking for a Head of EMEA Policy to support our engagement with governments and third parties across the EMEA region.&lt;/p&gt; &lt;p&gt;The successful candidate will have deep experience engaging European and/or Middle Eastern policymakers, a history of driving policy and regulatory outcomes, and the ability to connect business objectives to policy wins.&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;You…</description>
   </job>
@@ -1032,7 +1032,7 @@
     <office_location>New York, NY; San Francisco, CA; Washington, DC</office_location>
     <region>US</region>
     <date_posted>2026-11-18</date_posted>
-    <age_days>14</age_days>
+    <age_days>15</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;At Scale, we believe that AI will dramatically improve the world, and our mission is to accelerate the development of AI. As Scale continues to grow its Government Relations &amp;amp; Policy Insights function, we are looking for an AI Policy Lead to support policy development and engagements with governments and third parties in the US and globally.&amp;nbsp;&lt;/p&gt; &lt;p&gt;The successful candidate will combine deep AI policy expertise, experience driving regulatory and policy outcomes, and the ability to connect business objectives to policy wins.&amp;nbsp;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;You Will:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;ul&gt;…</description>
   </job>
@@ -1046,7 +1046,7 @@
     <office_location>Kuwait City, Kuwait</office_location>
     <region>US</region>
     <date_posted>2026-11-18</date_posted>
-    <age_days>14</age_days>
+    <age_days>15</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;Scale’s rapidly growing Global Public Sector team is expanding, and is focused on using AI to address critical challenges facing the public sector around the world. Our core work consists of:&lt;/p&gt; &lt;ol&gt; &lt;li&gt;Building custom AI applications that will impact millions of citizens and government employees&lt;/li&gt; &lt;li&gt;Generating high-quality training data for custom LLMs&lt;/li&gt; &lt;li&gt;Upskilling and AI advisory services to spread the impact of AI&lt;/li&gt; &lt;/ol&gt; &lt;p&gt;As our founding Strategist for Kuwait, you’ll be responsible for growing the Global Public Sector business unit and partnering with technical…</description>
   </job>
@@ -1060,7 +1060,7 @@
     <office_location>New York, NY; San Francisco, CA</office_location>
     <region>US</region>
     <date_posted>2026-11-18</date_posted>
-    <age_days>14</age_days>
+    <age_days>15</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;The AI Development Strategist will report directly to vertical sales leadership and will play a critical role in generating and qualifying pipeline across Scale AI’s enterprise business. This is an education-focused, customer-facing role responsible for owning early-stage enterprise opportunities through Stage 2 qualification while helping prospective customers understand Scale AI’s capabilities, AI infrastructure offerings, and output methodology.&lt;/p&gt; &lt;p&gt;This role is designed as a bridge into strategic enterprise AI sales and is ideal for experienced outbound or mid-market sales…</description>
   </job>
@@ -1074,7 +1074,7 @@
     <office_location>San Francisco, CA; New York, NY</office_location>
     <region>US</region>
     <date_posted>2026-11-18</date_posted>
-    <age_days>14</age_days>
+    <age_days>15</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;Frontier AI labs decide what direction their models need to take before the actual training starts. As a Frontier Data Strategist on Scale's Generative AI team, you'll be a trusted voice in those decisions. You'll partner with research leads and senior stakeholders at the world's leading AI labs to shape the data strategy behind their next generation of models, then design the human-data programs to deliver it.&lt;/p&gt; &lt;p&gt;You'll sit where frontier research meets Scale's product roadmap, and you'll be expected to move both. With customers, you'll own senior, technically grounded relationships,…</description>
   </job>
@@ -1088,7 +1088,7 @@
     <office_location>Doha, Qatar </office_location>
     <region>US</region>
     <date_posted>2026-11-18</date_posted>
-    <age_days>14</age_days>
+    <age_days>15</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;Scale’s rapidly growing Global Public Sector team is focused on using AI to address critical challenges facing the public sector around the world. Our core work consists of:&lt;/p&gt; &lt;ol&gt; &lt;li&gt;Building custom AI applications that will impact millions of citizens and government employees&lt;/li&gt; &lt;li&gt;Generating high-quality training data for custom LLMs&lt;/li&gt; &lt;li&gt;Upskilling and AI advisory services to spread the impact of AI&lt;/li&gt; &lt;/ol&gt; &lt;p&gt;As a Strategist, you’ll be responsible for growing the Global Public Sector business unit and partnering with technical stakeholders to identify and win major…</description>
   </job>
@@ -1102,7 +1102,7 @@
     <office_location>United States</office_location>
     <region>US</region>
     <date_posted>2026-11-17</date_posted>
-    <age_days>15</age_days>
+    <age_days>16</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1116,7 +1116,7 @@
     <office_location>Delhi, India</office_location>
     <region>International</region>
     <date_posted>2026-11-16</date_posted>
-    <age_days>16</age_days>
+    <age_days>17</age_days>
     <source>ashby</source>
     <description>About the Team: OpenAI’s mission is to ensure that artificial general intelligence (AGI) benefits all of humanity. Achieving this goal requires more than cutting-edge research—it demands deep, ongoing engagement with the policymakers, communities, and institutions shaping the future of AI. The Global Affairs team leads this engagement. We cultivate authentic, collaborative relationships with public officials, regulators, multilateral bodies, civil society leaders, and the broader AI policymaking community to ensure that diverse perspectives inform our work. By bringing external insights into…</description>
   </job>
@@ -1130,7 +1130,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-16</date_posted>
-    <age_days>16</age_days>
+    <age_days>17</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s Legal team plays a crucial role in advancing our mission by tackling innovative and fundamental legal issues in AI. The team includes professionals from diverse legal fields—technology, AI, infrastructure, privacy, IP, corporate, employment, tax, regulatory, and litigation—who collaborate closely with colleagues across the company. If you are passionate about being a technology lawyer working on cutting-edge challenges, you’ll thrive here. About the Role We’re seeking a senior lawyer to participate in commercial legal strategy and execution across OpenAI’s fast-growing…</description>
   </job>
@@ -1144,7 +1144,7 @@
     <office_location>India</office_location>
     <region>International</region>
     <date_posted>2026-11-16</date_posted>
-    <age_days>16</age_days>
+    <age_days>17</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1158,7 +1158,7 @@
     <office_location>United States</office_location>
     <region>US</region>
     <date_posted>2026-11-13</date_posted>
-    <age_days>19</age_days>
+    <age_days>20</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
   </job>
@@ -1172,7 +1172,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-12</date_posted>
-    <age_days>20</age_days>
+    <age_days>21</age_days>
     <source>ashby</source>
     <description>In 2026, we launched Computer, the defining product for the new era of agentic AI. We’ve scaled beyond the millions of people using Perplexity every day for research, shopping, investing, and curiosity into a new paradigm of using AI to transform knowledge into action. Thousands of attorneys, Am Law firms, and corporate legal teams already rely on Perplexity every week—and Legal is one of our highest-conviction enterprise verticals. Following the playbook that scaled Perplexity Finance, we are looking for an entrepreneurial Product Manager to build and scale our Legal vertical from the ground…</description>
   </job>
@@ -1186,7 +1186,7 @@
     <office_location>Dublin, Ireland</office_location>
     <region>International</region>
     <date_posted>2026-11-12</date_posted>
-    <age_days>20</age_days>
+    <age_days>21</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s Communications team is responsible for helping people understand our technology, our mission, and the impact AI can have when deployed safely and responsibly. Across EMEA, we work closely with business, start-up, developer, product, marketing, global affairs, and policy teams to tell clear, credible stories about how OpenAI is helping organisations build, scale, and solve meaningful problems. The EMEA B2B Communications team is small, fast-moving, and highly cross-functional. We support some of OpenAI’s most important external audiences, including enterprises,…</description>
   </job>
@@ -1200,7 +1200,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-12</date_posted>
-    <age_days>20</age_days>
+    <age_days>21</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s Global Affairs team builds relationships with communities to help ensure that artificial intelligence benefits people broadly. The partnership team works with organizations and leaders across education, workforce development, labor, faith, civil rights, and other communities. We build partnerships that help people use AI in ways that matter to their lives, strengthen the organizations serving their communities, and ensure their experiences and concerns help shape OpenAI’s work. About the Role We’re looking for a resourceful partnerships professional who combines strong…</description>
   </job>
@@ -1214,7 +1214,7 @@
     <office_location>Washington, DC</office_location>
     <region>US</region>
     <date_posted>2026-11-11</date_posted>
-    <age_days>21</age_days>
+    <age_days>22</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI's mission is to ensure that artificial general intelligence benefits all of humanity. The U.S. Policy and Partnerships team sits within Global Affairs and helps translate that mission into trusted, practical engagement with civil society, community leaders, researchers, and other external stakeholders across the United States. Our current operating model is built around disciplined, cross-functional campaigns: moving from abstract persuasion to local proof, pairing policy expertise with real-world use cases, and working with trusted validators who can help communities…</description>
   </job>
@@ -1228,7 +1228,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-09</date_posted>
-    <age_days>23</age_days>
+    <age_days>24</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI's Legal team plays a crucial role in furthering OpenAI's mission by tackling innovative, fundamental legal issues in AI. If you're passionate about doing significant and unique work as a technology lawyer, this team is for you. The team comprises legal professionals from diverse fields, including technology, privacy, IP, corporate, cybersecurity, employment, tax, regulatory, and litigation. About the Role We’re growing our world-class Litigation and Regulatory team and seek an experienced counsel to support litigation matters related to AI model outputs, such as products…</description>
   </job>
@@ -1242,7 +1242,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-09</date_posted>
-    <age_days>23</age_days>
+    <age_days>24</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s Legal team plays a crucial role in advancing our mission by tackling innovative and fundamental legal issues in AI. The team includes professionals from diverse legal fields – technology, AI, infrastructure, privacy, IP, corporate, employment, tax, regulatory, and litigation – who collaborate closely with colleagues across the company. If you are passionate about being a technology lawyer working on cutting-edge challenges, you’ll thrive here. About the Role We are seeking an experienced attorney to join our commercial legal team. Based in the US, you will help lead…</description>
   </job>
@@ -1256,7 +1256,7 @@
     <office_location>San Francisco, Washington D.C.</office_location>
     <region>US</region>
     <date_posted>2026-11-06</date_posted>
-    <age_days>26</age_days>
+    <age_days>27</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;About Omidyar Network (ON):&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240,&amp;quot;335559740&amp;quot;:278}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;Omidyar Network (ON) is a philanthropic organization whose mission is to bend the arc of the digital revolution toward shared power, prosperity, and possibility. Digital technology is a powerful and ubiquitous force that, harnessed wisely, makes wondrous things happen. We believe in working together to guide…</description>
   </job>
@@ -1270,7 +1270,7 @@
     <office_location>San Francisco, Washington D.C.</office_location>
     <region>US</region>
     <date_posted>2026-11-06</date_posted>
-    <age_days>26</age_days>
+    <age_days>27</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;&lt;strong&gt;&lt;span data-contrast=&quot;auto&quot;&gt;About Omidyar Network (ON):&lt;/span&gt;&lt;/strong&gt;&lt;span data-ccp-props=&quot;{&amp;quot;134233117&amp;quot;:false,&amp;quot;134233118&amp;quot;:false,&amp;quot;201341983&amp;quot;:0,&amp;quot;335559738&amp;quot;:240,&amp;quot;335559739&amp;quot;:240,&amp;quot;335559740&amp;quot;:278}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt; &lt;p&gt;Omidyar Network (ON) is a philanthropic organization whose mission is to bend the arc of the digital revolution toward shared power, prosperity, and possibility. Digital technology is a powerful and ubiquitous force that, harnessed wisely, makes wondrous things happen. We believe in working together to guide…</description>
   </job>
@@ -1284,23 +1284,9 @@
     <office_location>Washington, DC; San Francisco </office_location>
     <region>US</region>
     <date_posted>2026-11-05</date_posted>
-    <age_days>27</age_days>
+    <age_days>28</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;&lt;strong&gt;About Omidyar Network (ON):&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Omidyar Network (ON) is a philanthropic organization whose mission is to bend the arc of the digital revolution toward shared power, prosperity, and possibility. Digital technology is a powerful and ubiquitous force that, harnessed wisely, makes wondrous things happen. We believe in working together to guide tech’s trajectory intentionally. Our vision is for our shared humanity to steer our digital future.&lt;/p&gt; &lt;p&gt;So far, we have committed more than $1.94 billion to initiatives that share our vision. We engage, partner with, and fund some…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557052950</job_id>
-    <title>Senior Consultant Data, AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557052950</apply_url>
-    <office_location>India, Karnataka, Bangalore; India, Telangana, Hyderabad</office_location>
-    <region>International</region>
-    <date_posted>2026-11-05</date_posted>
-    <age_days>27</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>eightfold-microsoft-1970393557048490</job_id>
@@ -1312,7 +1298,7 @@
     <office_location>Thailand, Multiple Locations, Multiple Locations</office_location>
     <region>US</region>
     <date_posted>2026-11-04</date_posted>
-    <age_days>28</age_days>
+    <age_days>29</age_days>
     <source>eightfold</source>
     <description/>
   </job>
@@ -1326,7 +1312,7 @@
     <office_location>Singapore, Singapore, Singapore</office_location>
     <region>International</region>
     <date_posted>2026-11-03</date_posted>
-    <age_days>29</age_days>
+    <age_days>30</age_days>
     <source>eightfold</source>
     <description/>
   </job>
@@ -1340,7 +1326,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-03</date_posted>
-    <age_days>29</age_days>
+    <age_days>30</age_days>
     <source>ashby</source>
     <description>About the team OpenAI’s Transformation Leads help customers rethink what their business could do with AI. We work with executives and Heads of AI to build business reinvention roadmaps. For this, we provide Leadership Advisory and Collaborative Design support, with the objective to secure and accelerate new business models, including process redesign and culture change. About the role You’ll manage our Transformation Leads in America West and personally advise senior customers at our Executive Briefing Center in San Francisco. You’ll help a leadership team work through a business or cultural…</description>
   </job>
@@ -1354,7 +1340,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-03</date_posted>
-    <age_days>29</age_days>
+    <age_days>30</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s Legal team helps address the cutting-edge legal questions that arise from developing and deploying advanced AI. The Security and Public Sector Legal team helps protect OpenAI’s technology, systems, data, and people and supports the safe and responsible use of our tools. We work closely with technical and operational teams to provide practical advice on novel, consequential, and fast-moving issues. About the Role We are seeking a counsel to help lead legal responses to cybersecurity and AI safety incidents. This is an opportunity to bring deep incident response…</description>
   </job>
@@ -1368,7 +1354,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-11-02</date_posted>
-    <age_days>30</age_days>
+    <age_days>31</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI's Legal team plays a crucial role in furthering OpenAI's mission by tackling innovative, fundamental legal issues in AI. If you're passionate about doing significant and unique work as a technology lawyer, this team is for you. The team comprises legal professionals from diverse fields, including technology, privacy, IP, corporate, cybersecurity, employment, tax, regulatory, and litigation. About the Role We’re growing our IP team and seek an experienced attorney to lead OpenAI’s global trademark litigation and disputes strategy, and oversee our broader trademark and…</description>
   </job>
@@ -1382,7 +1368,7 @@
     <office_location>Remote</office_location>
     <region>US</region>
     <date_posted>2026-10-30</date_posted>
-    <age_days>33</age_days>
+    <age_days>34</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt; &lt;div&gt;To learn the Hiring Ranges for this position, please select your location from the &lt;strong&gt;Apply Now&lt;/strong&gt; dropdown menu. &lt;p style=&quot;text-align: justify; line-height: 1;&quot;&gt;To learn more about our Hiring Range System, please click this &lt;a href=&quot;https://docs.google.com/document/d/1ylUe7Ou0EbsOtGRBtUv1sSld3lbZ4mrYzo59tEkSjY8/edit?usp=sharing&quot; target=&quot;_blank&quot;&gt;&lt;span style=&quot;text-decoration: underline;&quot;&gt;&lt;strong&gt;link.&lt;/strong&gt;&lt;/span&gt;&lt;/a&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;About Mozilla&amp;nbsp;&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;a href=&quot;https://www.mozilla.org/en-US/&quot;&gt;&lt;span…</description>
   </job>
@@ -1396,7 +1382,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-10-30</date_posted>
-    <age_days>33</age_days>
+    <age_days>34</age_days>
     <source>ashby</source>
     <description>Perplexity AI is looking for a highly organized and resourceful IP Paralegal to serve as the operational backbone of a fast-growing, full-stack intellectual property program, with a primary responsibility for patent and trademark prosecution and portfolio management, and additional support work across copyrights, trade secrets, and open source compliance. This role reports to the Director of Intellectual Property and offers significant responsibility and direct exposure to novel questions at the intersection of artificial intelligence and IP law, as well as growth potential across other areas…</description>
   </job>
@@ -1410,7 +1396,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-10-30</date_posted>
-    <age_days>33</age_days>
+    <age_days>34</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s Legal team plays a crucial role in advancing our mission by tackling innovative and fundamental legal issues in AI. The team includes professionals from diverse legal fields—technology, AI, infrastructure, privacy, IP, corporate, employment, tax, regulatory, and litigation—who collaborate closely with colleagues across the company. If you are passionate about being an energy and infrastructure lawyer working on cutting-edge challenges, you’ll thrive here. About the Role We’re seeking an experienced energy lawyer to support the business on legal matters relating to the…</description>
   </job>
@@ -1424,7 +1410,7 @@
     <office_location>Germany</office_location>
     <region>International</region>
     <date_posted>2026-10-29</date_posted>
-    <age_days>34</age_days>
+    <age_days>35</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
   </job>
@@ -1438,7 +1424,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-10-28</date_posted>
-    <age_days>35</age_days>
+    <age_days>36</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. Our Communications team includes External Communications, Internal Communications, and other strategic communications functions. This team’s ethos is to support OpenAI’s mission and goals by clearly and authentically explaining our technology, values, and approach to safely building powerful AI. About the Role We’re looking for a senior communications leader to shape how OpenAI communicates about cybersecurity. This person will define the global narrative, lead communications…</description>
   </job>
@@ -1452,7 +1438,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-10-23</date_posted>
-    <age_days>40</age_days>
+    <age_days>41</age_days>
     <source>ashby</source>
     <description>We're hiring a Legal Response Specialist on Perplexity's Support team to handle legal and other sensitive tickets. You'll help Legal answer routine requests for information and support Governance, Risk &amp; Compliance, or GRC, on privacy and security requests. You'll review cases, write responses, and follow up until the work is done. Support Engineering owns the routing and safeguards that keep these tickets from being missed, answered by AI, or automatically closed. Responsibilities Monitor designated Support and Legal channels, assess urgency, and route requests for human review. Promptly…</description>
   </job>
@@ -1466,7 +1452,7 @@
     <office_location>Japan</office_location>
     <region>International</region>
     <date_posted>2026-10-23</date_posted>
-    <age_days>40</age_days>
+    <age_days>41</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
   </job>
@@ -1480,7 +1466,7 @@
     <office_location>United States</office_location>
     <region>US</region>
     <date_posted>2026-10-23</date_posted>
-    <age_days>40</age_days>
+    <age_days>41</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
   </job>
@@ -1494,7 +1480,7 @@
     <office_location>Korea, Seoul, Seoul</office_location>
     <region>International</region>
     <date_posted>2026-10-20</date_posted>
-    <age_days>43</age_days>
+    <age_days>44</age_days>
     <source>eightfold</source>
     <description/>
   </job>
@@ -1508,7 +1494,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-10-20</date_posted>
-    <age_days>43</age_days>
+    <age_days>44</age_days>
     <source>ashby</source>
     <description>About the team Governance, Risk, and Compliance (GRC) builds compliance programs and provides assurance for OpenAI’s technology, people, and products. We combine technical understanding with practical operations to reduce risk, support product and research teams, and produce reliable evidence of how our controls work. About the role As a Regulatory Compliance Program Manager, you will build and operate programs that turn regulatory requirements into clear responsibilities, effective processes, and evidence that can withstand external scrutiny. Your work will focus on AI safety/security and…</description>
   </job>
@@ -1522,7 +1508,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-10-19</date_posted>
-    <age_days>44</age_days>
+    <age_days>45</age_days>
     <source>ashby</source>
     <description>About the Role This Events Manager will support the planning and execution of high-touch creator, press, and executive-facing events at OpenAI. Working under the guidance of the Event Management Lead, this person will own critical workstreams across guest experience, front-of-house operations, vendor coordination, production logistics, and post-event reporting. The ideal candidate is highly detail-oriented, polished under pressure, and experienced in building white glove experiences for high-profile guests, including creators, media, executives, talent teams, and senior external partners.…</description>
   </job>
@@ -1536,7 +1522,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-10-16</date_posted>
-    <age_days>47</age_days>
+    <age_days>48</age_days>
     <source>ashby</source>
     <description>About the Team Safety Systems manages the complete lifecycle of safety efforts for OpenAI’s frontier models, ensuring our models are deployed responsibly and have a positive impact on society. Our work spans diverse research and engineering initiatives—from system-level safeguards and model training to evaluation and red-teaming—all aimed at mitigating misuse, misalignment, and maintaining our high bar for safety. We lead OpenAI's commitment to developing and deploying safe Artificial General Intelligence (AGI), fostering a culture of trust, responsibility, and transparency. Our goal is to…</description>
   </job>
@@ -1550,7 +1536,7 @@
     <office_location>Brazil</office_location>
     <region>International</region>
     <date_posted>2026-10-15</date_posted>
-    <age_days>48</age_days>
+    <age_days>49</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1564,7 +1550,7 @@
     <office_location>Singapore</office_location>
     <region>International</region>
     <date_posted>2026-10-14</date_posted>
-    <age_days>49</age_days>
+    <age_days>50</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1578,7 +1564,7 @@
     <office_location>United States</office_location>
     <region>US</region>
     <date_posted>2026-10-12</date_posted>
-    <age_days>51</age_days>
+    <age_days>52</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
   </job>
@@ -1592,7 +1578,7 @@
     <office_location>New York</office_location>
     <region>US</region>
     <date_posted>2026-10-08</date_posted>
-    <age_days>55</age_days>
+    <age_days>56</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1606,7 +1592,7 @@
     <office_location>New York</office_location>
     <region>US</region>
     <date_posted>2026-10-08</date_posted>
-    <age_days>55</age_days>
+    <age_days>56</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1620,7 +1606,7 @@
     <office_location>Washington, DC</office_location>
     <region>US</region>
     <date_posted>2026-10-05</date_posted>
-    <age_days>58</age_days>
+    <age_days>59</age_days>
     <source>ashby</source>
     <description>About the team OpenAI’s Legal team plays a crucial role in advancing our mission by tackling innovative and fundamental legal issues in AI. The team includes professionals from diverse legal fields—technology, AI, government contracting, privacy, IP, corporate, employment, tax, regulatory, and litigation—who collaborate closely with colleagues across the company. If you are passionate about helping bring cutting-edge AI technology to the public sector while navigating complex legal and regulatory landscapes, you’ll thrive here. About the role We’re seeking a Legal Contracts Manager to support…</description>
   </job>
@@ -1634,7 +1620,7 @@
     <office_location>Chile</office_location>
     <region>US</region>
     <date_posted>2026-10-05</date_posted>
-    <age_days>58</age_days>
+    <age_days>59</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1648,7 +1634,7 @@
     <office_location>Remote</office_location>
     <region>US</region>
     <date_posted>2026-10-05</date_posted>
-    <age_days>58</age_days>
+    <age_days>59</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1662,7 +1648,7 @@
     <office_location>Colombia</office_location>
     <region>International</region>
     <date_posted>2026-10-04</date_posted>
-    <age_days>59</age_days>
+    <age_days>60</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1676,7 +1662,7 @@
     <office_location>Mexico</office_location>
     <region>International</region>
     <date_posted>2026-10-04</date_posted>
-    <age_days>59</age_days>
+    <age_days>60</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1690,7 +1676,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-10-02</date_posted>
-    <age_days>61</age_days>
+    <age_days>62</age_days>
     <source>ashby</source>
     <description>Perplexity is seeking a Director of Events to own our external events worldwide: the ones we host, the stages we speak on, and the ones we sponsor. You will set the strategy, run production, manage the budget, and build the team. If you have produced a flagship and a dinner in the same week, know what a good sponsorship deal looks like, and want to build an events function from the ground up, this role is for you. Responsibilities Own events. Hosted, speaking, sponsored. Strategy, budget, production, results. Set the calendar. Decide which events we run, which we speak at, and which we skip.…</description>
   </job>
@@ -1704,7 +1690,7 @@
     <office_location>United States</office_location>
     <region>US</region>
     <date_posted>2026-10-02</date_posted>
-    <age_days>61</age_days>
+    <age_days>62</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
@@ -1718,7 +1704,7 @@
     <office_location>Washington, DC</office_location>
     <region>US</region>
     <date_posted>2026-10-01</date_posted>
-    <age_days>62</age_days>
+    <age_days>63</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s mission is to ensure that general-purpose artificial intelligence benefits all of humanity. We believe that achieving our goal requires effective engagement with public policy stakeholders and the broader community impacted by AI. Accordingly, our Global Affairs team builds authentic, collaborative relationships with public officials and the broader AI policymaking community to inform and support our shared work in these domains. We ensure that insights from policymakers inform our work and - in collaboration with our colleagues and external stakeholders - seek to…</description>
   </job>
@@ -1732,7 +1718,7 @@
     <office_location>Singapore</office_location>
     <region>International</region>
     <date_posted>2026-09-28</date_posted>
-    <age_days>65</age_days>
+    <age_days>66</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
   </job>
@@ -1746,7 +1732,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-09-22</date_posted>
-    <age_days>71</age_days>
+    <age_days>72</age_days>
     <source>ashby</source>
     <description>About the Team At OpenAI, our User Operations team safeguards our products and users from legal risk, regulatory non-compliance, fraud, and abuse. The team operates at the intersection of operations, compliance, and user trust, embedded within the broader User Operations organization and collaborating cross-functionally with Legal, Governance Risk &amp; Compliance, Policy and Engineering. We support a global and diverse user base across OpenAI’s suite of product offerings, and developer tools by managing sensitive inbound tickets, regulatory obligations, and escalations. Every user-facing action…</description>
   </job>
@@ -1760,7 +1746,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-09-09</date_posted>
-    <age_days>84</age_days>
+    <age_days>85</age_days>
     <source>ashby</source>
     <description>About the Team OpenAI’s Governance team helps shape how the company responsibly develops and deploys increasingly capable AI. We bring together technical evidence, policy, and operational perspectives to help the company address emerging risks, resolve difficult questions, and make well-supported decisions. Our work includes shaping and improving governance practices, supporting effective oversight, developing clear assessments and recommendations, and ensuring that decisions lead to action. We work closely with research, safety, security, legal, and product teams to identify gaps, reconcile…</description>
   </job>
@@ -1774,7 +1760,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-09-02</date_posted>
-    <age_days>91</age_days>
+    <age_days>92</age_days>
     <source>ashby</source>
     <description>Perplexity is revolutionizing how companies get work done. We are seeking a Virtual Events Manager to build the channel that shows people what our products can do and teaches them how to use them. You will develop a deep working knowledge of our products, turn that knowledge into compelling live experiences, and own the programs that convert audiences into active users and qualified pipeline. This role has two sides. You are a charismatic host and product storyteller who can command a virtual room, and you are the operator who keeps every event on the rails. You will find and prepare the…</description>
   </job>
@@ -1788,7 +1774,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-08-27</date_posted>
-    <age_days>97</age_days>
+    <age_days>98</age_days>
     <source>ashby</source>
     <description>Perplexity is revolutionizing search. We are seeking a Writer to join our team and work closely with Growth, Enterprise, Support, and Product. You will lead our content strategy, development, and copywriting. We want to create a brand that — if you want to build the foundation of content from 0 to 1, have a passion for AI, and love writing, this role is for you. Responsibilities Create exceptional and captivating content across Consumer and Enterprise use cases, including email copy, social media posts, in-product copy, support pages, FAQs, video scripts, case studies, white papers, outbound…</description>
   </job>
@@ -1802,7 +1788,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-08-17</date_posted>
-    <age_days>107</age_days>
+    <age_days>108</age_days>
     <source>ashby</source>
     <description>Summary of Role Perplexity AI is looking for a Principal Counsel, Corporate to serve as the company’s primary lawyer for corporate governance, equity, and financing matters. In this role, you’ll own the full corporate legal lifecycle, from board and stockholder governance and equity administration to financings, secondary transactions, and entity management as we scale globally. You’ll work closely with our Finance, Accounting, Tax and People teams, as well as with our executive team and investors. You’ll drive transactions from term sheet through closing, build the governance infrastructure…</description>
   </job>
@@ -1816,7 +1802,7 @@
     <office_location>United Arab Emirates</office_location>
     <region>US</region>
     <date_posted>2026-08-14</date_posted>
-    <age_days>110</age_days>
+    <age_days>111</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
   </job>
@@ -1830,7 +1816,7 @@
     <office_location>India, Telangana, Hyderabad</office_location>
     <region>International</region>
     <date_posted>2026-08-07</date_posted>
-    <age_days>117</age_days>
+    <age_days>118</age_days>
     <source>eightfold</source>
     <description/>
   </job>
@@ -1844,7 +1830,7 @@
     <office_location>India, Telangana, Hyderabad</office_location>
     <region>International</region>
     <date_posted>2026-08-07</date_posted>
-    <age_days>117</age_days>
+    <age_days>118</age_days>
     <source>eightfold</source>
     <description/>
   </job>
@@ -1858,7 +1844,7 @@
     <office_location>India, Telangana, Hyderabad; India, Karnataka, Bangalore</office_location>
     <region>International</region>
     <date_posted>2026-08-06</date_posted>
-    <age_days>118</age_days>
+    <age_days>119</age_days>
     <source>eightfold</source>
     <description/>
   </job>
@@ -1872,7 +1858,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-07-08</date_posted>
-    <age_days>147</age_days>
+    <age_days>148</age_days>
     <source>ashby</source>
     <description>Perplexity is seeking a highly experienced Governance, Risk &amp; Compliance Analyst to join our world-class team. You will help shape our compliance and risk management program. If you are a self-motivated, organized professional with a passion for driving compliance and building customer trust, this is an exciting chance to join a fast-growing startup and help revolutionize the way people search and interact online. What You'll Do Implement and lead frameworks such as SOC2, ISO 27001 and HIPAA. Ensuring compliance with certification requirements Ensure and maintain compliance with GDPR, CCPA,…</description>
   </job>
@@ -1886,23 +1872,9 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-07-01</date_posted>
-    <age_days>154</age_days>
+    <age_days>155</age_days>
     <source>ashby</source>
     <description>Perplexity is seeking a Senior Editor to lead the quality and velocity of everything we publish. Our content spans a range of audiences, channels, and objectives. You will set the editorial bar for excellence and make every writer around you measurably better. If you treat a clunky sentence and a sprawling launch narrative as the same kind of craft, take pride in language without being precious about deadlines, and want to build a world-class editorial function from the ground up, this role is for you. Responsibilities Own editorial quality end to end. Reject mediocrity. Demand clarity.…</description>
-  </job>
-  <job>
-    <job_id>ashby-elevenlabs-ff152bcd-af7d-408d-88a1-883e03502c4c</job_id>
-    <title>Commercial Counsel - Partnerships</title>
-    <company>ElevenLabs</company>
-    <employer_type>AI organization</employer_type>
-    <bucket>Legal</bucket>
-    <apply_url>https://jobs.ashbyhq.com/ElevenLabs/ff152bcd-af7d-408d-88a1-883e03502c4c</apply_url>
-    <office_location>New York</office_location>
-    <region>US</region>
-    <date_posted>2026-05-26</date_posted>
-    <age_days>190</age_days>
-    <source>ashby</source>
-    <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
   </job>
   <job>
     <job_id>ashby-perplexity-2be717cb-ad3e-4052-a464-79b107a70406</job_id>
@@ -1914,7 +1886,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-03-17</date_posted>
-    <age_days>260</age_days>
+    <age_days>261</age_days>
     <source>ashby</source>
     <description>Perplexity is seeking a highly motivated and skilled Demand Generation Lead to join our GTM team. This is a high-impact, high-autonomy role. You’ll own Perplexity’s demand generation engine for our enterprise and business products, partnering closely with Sales, Product Marketing, and Revenue Operations to accelerate pipeline and revenue growth. If you’re the kind of marketer who builds their own tools, automates ruthlessly, and treats every campaign as an experiment—this role was written for you. RESPONSIBILITES Own Perplexity’s end-to-end demand generation strategy with direct…</description>
   </job>
@@ -1928,7 +1900,7 @@
     <office_location>Washington DC</office_location>
     <region>US</region>
     <date_posted>2026-03-10</date_posted>
-    <age_days>267</age_days>
+    <age_days>268</age_days>
     <source>lever</source>
     <description>The Future of Life Institute (FLI) is looking to expand our US policy team to help with our policy work and US government engagement to promote the safe governance of AI through a bipartisan lens. As we are always looking for strong talent for the US policy team, we are hiring new team members on a rolling basis. The US Policy Team Members will report directly to the Head of US Policy. Who we are FLI educates and engages lawmakers, key stakeholders, and the general public about transformative technologies and their implications. We advocate for policies and approaches that mitigate…</description>
   </job>
@@ -1942,7 +1914,7 @@
     <office_location>San Francisco</office_location>
     <region>US</region>
     <date_posted>2026-01-15</date_posted>
-    <age_days>321</age_days>
+    <age_days>322</age_days>
     <source>ashby</source>
     <description>Perplexity is revolutionizing how companies get work done. We are seeking a Senior Manager, Executive Communications to join our team and serve as a strategic partner to our leadership. You will architect and amplify the voices of our executives to inspire our rapidly growing team. If you have a passion for shaping culture through communication, thrive in bridging the gap between leadership vision and employee engagement, and want to build a world-class communications function from 0 to 1, this role is for you. Responsibilities Create exceptional and strategic executive communications,…</description>
   </job>
@@ -1956,7 +1928,7 @@
     <office_location>Anywhere (Open Globally)</office_location>
     <region>US</region>
     <date_posted>2025-05-29</date_posted>
-    <age_days>552</age_days>
+    <age_days>553</age_days>
     <source>lever</source>
     <description>Position Overview CARMA seeks an innovative economist to join our Geostrategic Dynamics team, exploring how advanced AI systems will reshape global economic paradigms, incentive structures, and power dynamics. You'll develop models to analyze critical risks including labor obsolescence, economic instability, concentration of power, shocks to the financial system, and degraded living standards as AI capabilities accelerate. This research aims to anticipate and identify vulnerabilities in economic systems before they manifest as widespread harms. You'll join a collaborative, intellectually…</description>
   </job>
@@ -1970,7 +1942,7 @@
     <office_location>Anywhere (Open Globally)</office_location>
     <region>US</region>
     <date_posted>2025-05-28</date_posted>
-    <age_days>553</age_days>
+    <age_days>554</age_days>
     <source>lever</source>
     <description>Position Overview CARMA is seeking an exceptional combined Communications Director and Staff Director, in one person, to play a pivotal role in advancing our mission. This position combines both strategic leadership and hands-on execution of communications with high-level organizational support to ensure CARMA operates effectively while communicating its critical work with clarity and impact. As a focused organization addressing complex challenges in AI safety, CARMA maintains a lean team structure where team members take on complementary responsibilities. Understanding this space is an…</description>
   </job>
