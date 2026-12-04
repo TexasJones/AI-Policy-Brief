@@ -1,5 +1,47 @@
 <?xml version="1.0" ?>
-<jobs generated="2026-12-04T13:31:14Z" count="129">
+<jobs generated="2026-12-04T17:40:32Z" count="132">
+  <job>
+    <job_id>greenhouse-mozilla-8356685</job_id>
+    <title>AI Policy Manager</title>
+    <company>Mozilla</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Policy</bucket>
+    <apply_url>https://job-boards.greenhouse.io/mozilla/jobs/8356685</apply_url>
+    <office_location>Remote US</office_location>
+    <region>US</region>
+    <date_posted>2026-12-04</date_posted>
+    <age_days>0</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt; &lt;div&gt; &lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media,…</description>
+  </job>
+  <job>
+    <job_id>greenhouse-anthropic-5501861008</job_id>
+    <title>Director, Tax Policy and Special Projects</title>
+    <company>Anthropic</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Policy</bucket>
+    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5501861008</apply_url>
+    <office_location>New York City, NY; San Francisco, CA; Washington, DC</office_location>
+    <region>US</region>
+    <date_posted>2026-12-04</date_posted>
+    <age_days>0</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Legislatures, tax authorities and international organizations are considering how to tax AI and the infrastructure behind it. Their choices will affect how governments…</description>
+  </job>
+  <job>
+    <job_id>greenhouse-anthropic-5499471008</job_id>
+    <title>Policy Communications Manager, DC</title>
+    <company>Anthropic</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Communications</bucket>
+    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5499471008</apply_url>
+    <office_location>Washington, DC</office_location>
+    <region>US</region>
+    <date_posted>2026-12-04</date_posted>
+    <age_days>0</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a Policy Communications team member at Anthropic, you will help shape how Anthropic is understood by policymakers, political influencers, and the…</description>
+  </job>
   <job>
     <job_id>greenhouse-anthropic-5498882008</job_id>
     <title>IP Counsel, Copyright</title>
@@ -13,20 +55,6 @@
     <age_days>0</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;We are seeking experienced IP Counsel to join our IP legal team with a focus on copyright. You will work with our AI research and model development teams, and with…</description>
-  </job>
-  <job>
-    <job_id>workday-pwc-777637WD</job_id>
-    <title>Microsoft D365 ERP (F&amp;O) AI/Copilot Functional Consultant - Senior Associate</title>
-    <company>PwC</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/IL-Chicago/Microsoft-D365-ERP--F-O--AI-Copilot-Functional-Consultant---Senior-Associate_777637WD</apply_url>
-    <office_location>63 Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-12-03</date_posted>
-    <age_days>1</age_days>
-    <source>workday</source>
-    <description/>
   </job>
   <job>
     <job_id>greenhouse-bursonglobalcareers-5465644008</job_id>
@@ -869,6 +897,20 @@
     <description>&lt;p&gt;At Scale, we believe that AI will dramatically improve the world, and our mission is to accelerate the development of AI. As Scale continues to grow its Government Relations and Policy Insights function, we are looking for a US Policy and International Engagement lead to support our engagement with the US government and US-based diplomatic community.&lt;/p&gt; &lt;p&gt;The successful candidate will have experience engaging US Executive Branch and foreign officials, a history of driving policy and regulatory outcomes, and the ability to connect business objectives to policy wins.&amp;nbsp;&lt;/p&gt;…</description>
   </job>
   <job>
+    <job_id>eightfold-microsoft-1970393556979466</job_id>
+    <title>Senior Technology Consultant, Data and AI and Agentic AI</title>
+    <company>Microsoft</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556979466</apply_url>
+    <office_location>Netherlands, Multiple Locations, Multiple Locations</office_location>
+    <region>International</region>
+    <date_posted>2026-11-23</date_posted>
+    <age_days>11</age_days>
+    <source>eightfold</source>
+    <description/>
+  </job>
+  <job>
     <job_id>ashby-openai-c1241d53-0948-4f27-82fb-18192830dbf1</job_id>
     <title>Counsel, Employment</title>
     <company>OpenAI</company>
@@ -1063,34 +1105,6 @@
     <age_days>16</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;Scale’s rapidly growing Global Public Sector team is focused on using AI to address critical challenges facing the public sector around the world. Our core work consists of:&lt;/p&gt; &lt;ol&gt; &lt;li&gt;Building custom AI applications that will impact millions of citizens and government employees&lt;/li&gt; &lt;li&gt;Generating high-quality training data for custom LLMs&lt;/li&gt; &lt;li&gt;Upskilling and AI advisory services to spread the impact of AI&lt;/li&gt; &lt;/ol&gt; &lt;p&gt;As a Strategist, you’ll be responsible for growing the Global Public Sector business unit and partnering with technical stakeholders to identify and win major…</description>
-  </job>
-  <job>
-    <job_id>workday-pwc-773918WD</job_id>
-    <title>Digital &amp; AI Strategy Consultant - Senior Manager - Pharma, Life Sciences, Medtech Sectors</title>
-    <company>PwC</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/NY-New-York/Digital---AI-Strategy-Consultant---Senior-Manager---Pharma--Life-Sciences--Medtech-Sectors_773918WD</apply_url>
-    <office_location>7 Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-11-17</date_posted>
-    <age_days>17</age_days>
-    <source>workday</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>workday-pwc-773916WD</job_id>
-    <title>Digital &amp; AI Strategy Consultant - Manager - Pharma, Life Sciences, Medtech Sectors</title>
-    <company>PwC</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/NY-New-York/Digital---AI-Strategy-Consultant---Manager---Pharma--Life-Sciences--Medtech-Sectors_773916WD-1</apply_url>
-    <office_location>7 Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-11-17</date_posted>
-    <age_days>17</age_days>
-    <source>workday</source>
-    <description/>
   </job>
   <job>
     <job_id>ashby-elevenlabs-7d01b1ec-511d-40bf-a6ed-88b212932edb</job_id>
@@ -1707,6 +1721,34 @@
     <age_days>112</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
+  </job>
+  <job>
+    <job_id>eightfold-microsoft-1970393556942264</job_id>
+    <title>Data and AI Security Consultant</title>
+    <company>Microsoft</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556942264</apply_url>
+    <office_location>India, Telangana, Hyderabad</office_location>
+    <region>International</region>
+    <date_posted>2026-08-07</date_posted>
+    <age_days>119</age_days>
+    <source>eightfold</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>eightfold-microsoft-1970393556942258</job_id>
+    <title>Data and AI Security Consultant</title>
+    <company>Microsoft</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556942258</apply_url>
+    <office_location>India, Telangana, Hyderabad</office_location>
+    <region>International</region>
+    <date_posted>2026-08-07</date_posted>
+    <age_days>119</age_days>
+    <source>eightfold</source>
+    <description/>
   </job>
   <job>
     <job_id>ashby-perplexity-977b626c-5546-42c6-95c8-4e2350ec41c9</job_id>
