@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<jobs generated="2026-12-05T13:31:38Z" count="139">
+<jobs generated="2026-12-05T17:42:10Z" count="134">
   <job>
     <job_id>greenhouse-mozilla-8356685</job_id>
     <title>AI Policy Manager</title>
@@ -799,20 +799,6 @@
     <description>About the Team OpenAI's Legal team plays a crucial role in furthering OpenAI's mission by tackling innovative, fundamental legal issues in AI. If you're passionate about doing significant and unique work with technology lawyers, this team is for you. The team comprises legal professionals from diverse fields, including technology, privacy, IP, corporate, cybersecurity, employment, tax, regulatory, and litigation. About the Role OpenAI seeks an experienced threat assessment professional to strengthen, evolve, and scale OpenAI’s approach to high-risk safety scenarios involving potential…</description>
   </job>
   <job>
-    <job_id>eightfold-microsoft-1970393557050890</job_id>
-    <title>Business Strategy Manager - AI-First Operating Model</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557050890</apply_url>
-    <office_location>United States, Multiple Locations, Multiple Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-11-30</date_posted>
-    <age_days>5</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
     <job_id>ashby-openai-1be72f46-cbf0-4039-9b62-615b6238cdac</job_id>
     <title>Deal Strategist, AMER</title>
     <company>OpenAI</company>
@@ -1021,20 +1007,6 @@
     <age_days>16</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt; &lt;div&gt; &lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media,…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556657600</job_id>
-    <title>Principal Apps AI Consultant</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556657600</apply_url>
-    <office_location>India, Telangana, Hyderabad; India, Karnataka, Bangalore</office_location>
-    <region>International</region>
-    <date_posted>2026-11-19</date_posted>
-    <age_days>16</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>ashby-openai-ecb1119c-0439-4b8d-938b-851b3ed84a02</job_id>
@@ -1343,34 +1315,6 @@
     <age_days>30</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;&lt;strong&gt;About Omidyar Network (ON):&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Omidyar Network (ON) is a philanthropic organization whose mission is to bend the arc of the digital revolution toward shared power, prosperity, and possibility. Digital technology is a powerful and ubiquitous force that, harnessed wisely, makes wondrous things happen. We believe in working together to guide tech’s trajectory intentionally. Our vision is for our shared humanity to steer our digital future.&lt;/p&gt; &lt;p&gt;So far, we have committed more than $1.94 billion to initiatives that share our vision. We engage, partner with, and fund some…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557048490</job_id>
-    <title>Technology Consultant - Apps &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557048490</apply_url>
-    <office_location>Thailand, Multiple Locations, Multiple Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-11-04</date_posted>
-    <age_days>31</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557050958</job_id>
-    <title>Technology Consultant - Data &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557050958</apply_url>
-    <office_location>Singapore, Singapore, Singapore</office_location>
-    <region>International</region>
-    <date_posted>2026-11-03</date_posted>
-    <age_days>32</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>ashby-openai-8d332d03-1f38-40e3-85be-b4c99231a896</job_id>
@@ -1831,20 +1775,6 @@
     <region>International</region>
     <date_posted>2026-08-07</date_posted>
     <age_days>120</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556950493</job_id>
-    <title>Principal Consultant - Dotnet Full stack &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556950493</apply_url>
-    <office_location>India, Telangana, Hyderabad; India, Karnataka, Bangalore</office_location>
-    <region>International</region>
-    <date_posted>2026-08-06</date_posted>
-    <age_days>121</age_days>
     <source>eightfold</source>
     <description/>
   </job>

@@ -1001,12 +1001,12 @@
     "new_last_7_days": 58
   },
   "2026-12-05": {
-    "total": 139,
+    "total": 134,
     "by_bucket": {
       "Policy": 40,
       "Communications": 36,
       "Legal": 38,
-      "Consulting": 25
+      "Consulting": 20
     },
     "by_company": {
       "Mozilla": 3,
@@ -1015,16 +1015,16 @@
       "Burson": 1,
       "ElevenLabs": 12,
       "OpenAI": 30,
-      "Microsoft": 8,
       "Cohere": 8,
       "Scale AI": 9,
+      "Microsoft": 3,
       "Omidyar Network": 3,
       "Future of Life Institute": 3
     },
     "by_region": {
-      "US": 110,
-      "International": 29
+      "US": 108,
+      "International": 26
     },
-    "new_last_7_days": 61
+    "new_last_7_days": 60
   }
 }
