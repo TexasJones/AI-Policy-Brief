@@ -1,40 +1,12 @@
 {
-  "date": "2026-12-07",
-  "total_jobs": 132,
+  "date": "2026-12-08",
+  "total_jobs": 129,
   "new_last_7_days": 60,
   "by_bucket": {
-    "Policy": 40,
     "Legal": 36,
-    "Communications": 36,
-    "Consulting": 20
+    "Consulting": 18,
+    "Policy": 40,
+    "Communications": 35
   },
-  "has_comparison": true,
-  "total_change": -70,
-  "bucket_trends": [
-    {
-      "bucket": "Communications",
-      "current": 36,
-      "prior": 33,
-      "change": 3
-    },
-    {
-      "bucket": "Policy",
-      "current": 40,
-      "prior": 43,
-      "change": -3
-    },
-    {
-      "bucket": "Legal",
-      "current": 36,
-      "prior": 48,
-      "change": -12
-    },
-    {
-      "bucket": "Consulting",
-      "current": 20,
-      "prior": 78,
-      "change": -58
-    }
-  ],
-  "new_employers": []
+  "has_comparison": false
 }
