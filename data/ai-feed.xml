@@ -1,5 +1,61 @@
 <?xml version="1.0" ?>
-<jobs generated="2026-12-11T02:16:50Z" count="138">
+<jobs generated="2026-12-11T13:31:18Z" count="136">
+  <job>
+    <job_id>ashby-openai-e578b71c-63e8-4130-b8a6-d2240551f290</job_id>
+    <title>Senior Counsel, Competition</title>
+    <company>OpenAI</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Legal</bucket>
+    <apply_url>https://jobs.ashbyhq.com/openai/e578b71c-63e8-4130-b8a6-d2240551f290</apply_url>
+    <office_location>London, UK</office_location>
+    <region>International</region>
+    <date_posted>2026-12-11</date_posted>
+    <age_days>0</age_days>
+    <source>ashby</source>
+    <description>About the Team OpenAI's Legal team plays a crucial role in furthering OpenAI's mission by tackling innovative, fundamental legal issues in AI. If you're passionate about doing significant and unique work as a technology lawyer, this team is for you. The team comprises professionals from diverse fields, including technology, AI, privacy, IP, corporate, employment, tax law, regulatory, and litigation. About the Role We’re seeking a senior lawyer to join OpenAI’s small but growing competition legal team and play a leadership role on a wide range of important legal and regulatory matters. This…</description>
+  </job>
+  <job>
+    <job_id>ashby-openai-722836d1-b1f6-429d-b11f-94138c9aba83</job_id>
+    <title>Senior Counsel, Australia &amp; New Zealand</title>
+    <company>OpenAI</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Legal</bucket>
+    <apply_url>https://jobs.ashbyhq.com/openai/722836d1-b1f6-429d-b11f-94138c9aba83</apply_url>
+    <office_location>Sydney, Australia</office_location>
+    <region>International</region>
+    <date_posted>2026-12-11</date_posted>
+    <age_days>0</age_days>
+    <source>ashby</source>
+    <description>About the Role We’re seeking a Senior Counsel to help navigate the increasing AI legislative and regulatory landscape in Australia and New Zealand. We’re looking for a legal self-starter, who is comfortable jumping into a deep dive of laws applicable to AI, as well as a broad range of AI regulatory issues that will help shape AI policy going forward and for which there is little precedent. This role reports to our Head of Legal, APAC. This role is based in Sydney. In this role, you will: Analyze regulations in Australia and New Zealand concerning AI to understand their impact on OpenAI and…</description>
+  </job>
+  <job>
+    <job_id>ashby-openai-28b365a3-e350-4d19-a273-3a692ea01f2f</job_id>
+    <title>Senior Counsel, Employment (APAC)</title>
+    <company>OpenAI</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Legal</bucket>
+    <apply_url>https://jobs.ashbyhq.com/openai/28b365a3-e350-4d19-a273-3a692ea01f2f</apply_url>
+    <office_location>Singapore</office_location>
+    <region>International</region>
+    <date_posted>2026-12-11</date_posted>
+    <age_days>0</age_days>
+    <source>ashby</source>
+    <description>About the Team OpenAI’s Legal team plays a crucial role in advancing our mission by tackling innovative and fundamental legal issues in AI. The team includes professionals with expertise spanning technology, AI, privacy, IP, corporate, tax, regulatory, and litigation. Our global Employment Legal team works with business leaders and People partners to resolve workplace issues and shape how OpenAI hires, manages and supports its workforce around the world. If you’re passionate about meaningful and unique work as in-house counsel, this team is for you. About the Role We’re hiring our first…</description>
+  </job>
+  <job>
+    <job_id>greenhouse-anthropic-5508116008</job_id>
+    <title>Policy Development, Competition</title>
+    <company>Anthropic</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Policy</bucket>
+    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5508116008</apply_url>
+    <office_location>New York City, NY; San Francisco, CA; Washington, DC</office_location>
+    <region>US</region>
+    <date_posted>2026-12-10</date_posted>
+    <age_days>1</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic's Policy Development team designs policy positions that help the world prepare for powerful AI. We develop these positions and the evidence…</description>
+  </job>
   <job>
     <job_id>greenhouse-anthropic-5506885008</job_id>
     <title>International Policy Lead, Technical Government Partnerships</title>
@@ -841,34 +897,6 @@
     <description>&lt;p&gt;At Scale, we are driving the future of AI and Machine Learning across a variety of industries. As the Program Manager for Compliance, you will play a pivotal role in the continued success of Scale. Your role will be instrumental in ensuring the effective operation of our Compliance department and our GRC function, allowing us to maintain the highest standards in our industry.&lt;/p&gt; &lt;p&gt;Reporting to the Director &amp;amp; Associate General Counsel, Compliance, you will be a dedicated program manager for Scale's enterprise compliance program and the person who turns policy into practice across…</description>
   </job>
   <job>
-    <job_id>eightfold-microsoft-1970393557109140</job_id>
-    <title>Azure/AI Technology Consultant-CTJ-Poly</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557109140</apply_url>
-    <office_location>United States, Maryland, Annapolis Junction</office_location>
-    <region>US</region>
-    <date_posted>2026-12-08</date_posted>
-    <age_days>3</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557008805</job_id>
-    <title>Azure/AI Technology Consultant-CTJ-Poly</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557008805</apply_url>
-    <office_location>United States, Virginia, Reston</office_location>
-    <region>US</region>
-    <date_posted>2026-12-08</date_posted>
-    <age_days>3</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
     <job_id>greenhouse-mozilla-8356685</job_id>
     <title>AI Policy Manager</title>
     <company>Mozilla</company>
@@ -967,20 +995,6 @@
     <description>About the Role OpenAI is seeking a senior individual contributor to help shape and execute some of our most complex and high-impact commercial opportunities. As AI becomes increasingly important to how organizations operate, the ability to translate sophisticated products and commercial structures into clear, compelling customer narratives is a strategic advantage. In this role, you will serve as an embedded strategic partner to AMER account teams, with a particular focus on high-value, complex, and first-of-kind deals. You will work directly with sellers and cross-functional partners to lead…</description>
   </job>
   <job>
-    <job_id>ashby-elevenlabs-445bbe06-55ea-4bce-ac3c-2f4b85841872</job_id>
-    <title>Public Sector Partnerships - Australia</title>
-    <company>ElevenLabs</company>
-    <employer_type>AI organization</employer_type>
-    <bucket>Legal</bucket>
-    <apply_url>https://jobs.ashbyhq.com/ElevenLabs/445bbe06-55ea-4bce-ac3c-2f4b85841872</apply_url>
-    <office_location>Australia</office_location>
-    <region>International</region>
-    <date_posted>2026-11-30</date_posted>
-    <age_days>11</age_days>
-    <source>ashby</source>
-    <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
-  </job>
-  <job>
     <job_id>ashby-cohere-1f084b11-4176-487b-ad1a-6c9e5c258f3f</job_id>
     <title>Government Affairs Lead – Germany (Berlin‑Based)</title>
     <company>Cohere</company>
@@ -1063,20 +1077,6 @@
     <age_days>18</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;At Scale, we believe that AI will dramatically improve the world, and our mission is to accelerate the development of AI. As Scale continues to grow its Government Relations and Policy Insights function, we are looking for a US Policy and International Engagement lead to support our engagement with the US government and US-based diplomatic community.&lt;/p&gt; &lt;p&gt;The successful candidate will have experience engaging US Executive Branch and foreign officials, a history of driving policy and regulatory outcomes, and the ability to connect business objectives to policy wins.&amp;nbsp;&lt;/p&gt;…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556979466</job_id>
-    <title>Senior Technology Consultant, Data and AI and Agentic AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556979466</apply_url>
-    <office_location>Netherlands, Multiple Locations, Multiple Locations</office_location>
-    <region>International</region>
-    <date_posted>2026-11-23</date_posted>
-    <age_days>18</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>ashby-openai-c1241d53-0948-4f27-82fb-18192830dbf1</job_id>
@@ -1805,34 +1805,6 @@
     <age_days>119</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556942264</job_id>
-    <title>Data and AI Security Consultant</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556942264</apply_url>
-    <office_location>India, Telangana, Hyderabad</office_location>
-    <region>International</region>
-    <date_posted>2026-08-07</date_posted>
-    <age_days>126</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556942258</job_id>
-    <title>Data and AI Security Consultant</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556942258</apply_url>
-    <office_location>India, Telangana, Hyderabad</office_location>
-    <region>International</region>
-    <date_posted>2026-08-07</date_posted>
-    <age_days>126</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>ashby-perplexity-977b626c-5546-42c6-95c8-4e2350ec41c9</job_id>
