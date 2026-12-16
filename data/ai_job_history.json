@@ -1,34 +1,4 @@
 {
-  "2026-11-10": {
-    "total": 228,
-    "by_bucket": {
-      "Policy": 46,
-      "Consulting": 80,
-      "Communications": 38,
-      "Legal": 64
-    },
-    "by_company": {
-      "xAI": 8,
-      "OpenAI": 37,
-      "Accenture": 57,
-      "Scale AI": 10,
-      "Mozilla": 2,
-      "Anthropic": 55,
-      "Omidyar Network": 3,
-      "Perplexity": 15,
-      "ElevenLabs": 18,
-      "Microsoft": 9,
-      "Cohere": 8,
-      "Burson": 1,
-      "PwC": 2,
-      "Future of Life Institute": 3
-    },
-    "by_region": {
-      "International": 36,
-      "US": 192
-    },
-    "new_last_7_days": 50
-  },
   "2026-11-11": {
     "total": 221,
     "by_bucket": {
@@ -977,5 +947,32 @@
       "International": 34
     },
     "new_last_7_days": 76
+  },
+  "2026-12-16": {
+    "total": 146,
+    "by_bucket": {
+      "Policy": 43,
+      "Communications": 35,
+      "Consulting": 23,
+      "Legal": 45
+    },
+    "by_company": {
+      "Scale AI": 10,
+      "Anthropic": 61,
+      "ElevenLabs": 12,
+      "OpenAI": 30,
+      "Cohere": 9,
+      "Microsoft": 5,
+      "Mozilla": 3,
+      "Perplexity": 9,
+      "Burson": 1,
+      "Omidyar Network": 3,
+      "Future of Life Institute": 3
+    },
+    "by_region": {
+      "US": 112,
+      "International": 34
+    },
+    "new_last_7_days": 74
   }
 }
