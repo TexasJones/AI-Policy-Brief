@@ -1,5 +1,61 @@
 <?xml version="1.0" ?>
-<jobs generated="2026-12-16T04:03:26Z" count="146">
+<jobs generated="2026-12-16T19:15:28Z" count="143">
+  <job>
+    <job_id>greenhouse-anthropic-5509597008</job_id>
+    <title>Product Policy Manager, Customer Engagement</title>
+    <company>Anthropic</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Policy</bucket>
+    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5509597008</apply_url>
+    <office_location>Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC</office_location>
+    <region>US</region>
+    <date_posted>2026-12-16</date_posted>
+    <age_days>0</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic's Safeguards organization builds the policies, evaluations, and enforcement systems that define and hold the limits on how Claude can be used. As more…</description>
+  </job>
+  <job>
+    <job_id>greenhouse-anthropic-5499863008</job_id>
+    <title>Policy Development, Technical AI Governance</title>
+    <company>Anthropic</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Policy</bucket>
+    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5499863008</apply_url>
+    <office_location>New York City, NY; San Francisco, CA</office_location>
+    <region>US</region>
+    <date_posted>2026-12-16</date_posted>
+    <age_days>0</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic believes AI capabilities are improving rapidly, and that AI safety policy needs to keep pace. Our Policy Development team translates technical…</description>
+  </job>
+  <job>
+    <job_id>greenhouse-anthropic-5183053008</job_id>
+    <title>Anthropic Fellows Program, The Anthropic Institute (Economics &amp; Policy)</title>
+    <company>Anthropic</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Policy</bucket>
+    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5183053008</apply_url>
+    <office_location>London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA</office_location>
+    <region>US</region>
+    <date_posted>2026-12-16</date_posted>
+    <age_days>0</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h1&gt;&lt;strong&gt;Anthropic Fellows Program overview&lt;/strong&gt;&lt;/h1&gt; &lt;p&gt;The Anthropic Fellows Program is designed to foster AI research and engineering talent. We provide funding and mentorship to…</description>
+  </job>
+  <job>
+    <job_id>ashby-openai-2283bb05-5ed7-439f-88c9-4e0888bb8c71</job_id>
+    <title>Head of Korea Policy, Global Affairs</title>
+    <company>OpenAI</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Policy</bucket>
+    <apply_url>https://jobs.ashbyhq.com/openai/2283bb05-5ed7-439f-88c9-4e0888bb8c71</apply_url>
+    <office_location>Seoul, South Korea</office_location>
+    <region>International</region>
+    <date_posted>2026-12-16</date_posted>
+    <age_days>0</age_days>
+    <source>ashby</source>
+    <description>About the Team OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. The Global Affairs team works with governments, civil society, industry, and research institutions to help shape the policies and partnerships needed to achieve that mission. We build trusted relationships, bring external perspectives into OpenAI’s decisions, and help policymakers understand the capabilities, risks, and opportunities of AI. Working closely with colleagues across research, product, legal, and communications, we advance responsible AI development and deployment and help…</description>
+  </job>
   <job>
     <job_id>greenhouse-scaleai-4752554005</job_id>
     <title>AI Policy Lead</title>
@@ -981,20 +1037,6 @@
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the Role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;As a Regional Research Economist at Anthropic, you will work to collaborate with governments, academia, industry, and civil society in your region to…</description>
   </job>
   <job>
-    <job_id>greenhouse-anthropic-5183053008</job_id>
-    <title>Anthropic Fellows Program, The Anthropic Institute (Economics &amp; Policy)</title>
-    <company>Anthropic</company>
-    <employer_type>AI organization</employer_type>
-    <bucket>Policy</bucket>
-    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5183053008</apply_url>
-    <office_location>London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA</office_location>
-    <region>US</region>
-    <date_posted>2026-12-10</date_posted>
-    <age_days>6</age_days>
-    <source>greenhouse</source>
-    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h1&gt;&lt;strong&gt;Anthropic Fellows Program overview&lt;/strong&gt;&lt;/h1&gt; &lt;p&gt;The Anthropic Fellows Program is designed to foster AI research and engineering talent. We provide funding and mentorship to…</description>
-  </job>
-  <job>
     <job_id>greenhouse-anthropic-5074052008</job_id>
     <title>Commercial Counsel, GTM</title>
     <company>Anthropic</company>
@@ -1035,34 +1077,6 @@
     <age_days>7</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;At Scale, we are driving the future of AI and Machine Learning across a variety of industries. As the Program Manager for Compliance, you will play a pivotal role in the continued success of Scale. Your role will be instrumental in ensuring the effective operation of our Compliance department and our GRC function, allowing us to maintain the highest standards in our industry.&lt;/p&gt; &lt;p&gt;Reporting to the Director &amp;amp; Associate General Counsel, Compliance, you will be a dedicated program manager for Scale's enterprise compliance program and the person who turns policy into practice across…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557109140</job_id>
-    <title>Azure/AI Technology Consultant-CTJ-Poly</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557109140</apply_url>
-    <office_location>United States, Maryland, Annapolis Junction</office_location>
-    <region>US</region>
-    <date_posted>2026-12-08</date_posted>
-    <age_days>8</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557008805</job_id>
-    <title>Azure/AI Technology Consultant-CTJ-Poly</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557008805</apply_url>
-    <office_location>United States, Virginia, Reston</office_location>
-    <region>US</region>
-    <date_posted>2026-12-08</date_posted>
-    <age_days>8</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>greenhouse-mozilla-8356685</job_id>
@@ -1245,20 +1259,6 @@
     <age_days>23</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;At Scale, we believe that AI will dramatically improve the world, and our mission is to accelerate the development of AI. As Scale continues to grow its Government Relations and Policy Insights function, we are looking for a US Policy and International Engagement lead to support our engagement with the US government and US-based diplomatic community.&lt;/p&gt; &lt;p&gt;The successful candidate will have experience engaging US Executive Branch and foreign officials, a history of driving policy and regulatory outcomes, and the ability to connect business objectives to policy wins.&amp;nbsp;&lt;/p&gt;…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556979466</job_id>
-    <title>Senior Technology Consultant, Data and AI and Agentic AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556979466</apply_url>
-    <office_location>Netherlands, Multiple Locations, Multiple Locations</office_location>
-    <region>International</region>
-    <date_posted>2026-11-23</date_posted>
-    <age_days>23</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>ashby-openai-c1241d53-0948-4f27-82fb-18192830dbf1</job_id>
@@ -1891,20 +1891,6 @@
     <description>About the Team OpenAI’s Governance team helps shape how the company responsibly develops and deploys increasingly capable AI. We bring together technical evidence, policy, and operational perspectives to help the company address emerging risks, resolve difficult questions, and make well-supported decisions. Our work includes shaping and improving governance practices, supporting effective oversight, developing clear assessments and recommendations, and ensuring that decisions lead to action. We work closely with research, safety, security, legal, and product teams to identify gaps, reconcile…</description>
   </job>
   <job>
-    <job_id>ashby-perplexity-76e72775-69db-4aea-b03b-a87d5a589f58</job_id>
-    <title>Virtual Events Manager</title>
-    <company>Perplexity</company>
-    <employer_type>AI organization</employer_type>
-    <bucket>Communications</bucket>
-    <apply_url>https://jobs.ashbyhq.com/Perplexity/76e72775-69db-4aea-b03b-a87d5a589f58</apply_url>
-    <office_location>San Francisco</office_location>
-    <region>US</region>
-    <date_posted>2026-09-02</date_posted>
-    <age_days>105</age_days>
-    <source>ashby</source>
-    <description>Perplexity is revolutionizing how companies get work done. We are seeking a Virtual Events Manager to build the channel that shows people what our products can do and teaches them how to use them. You will develop a deep working knowledge of our products, turn that knowledge into compelling live experiences, and own the programs that convert audiences into active users and qualified pipeline. This role has two sides. You are a charismatic host and product storyteller who can command a virtual room, and you are the operator who keeps every event on the rails. You will find and prepare the…</description>
-  </job>
-  <job>
     <job_id>ashby-perplexity-f05bd47b-bed8-4f00-9d9c-026c72578e82</job_id>
     <title>Writer</title>
     <company>Perplexity</company>
@@ -1931,34 +1917,6 @@
     <age_days>124</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556942264</job_id>
-    <title>Data and AI Security Consultant</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556942264</apply_url>
-    <office_location>India, Telangana, Hyderabad</office_location>
-    <region>International</region>
-    <date_posted>2026-08-07</date_posted>
-    <age_days>131</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556942258</job_id>
-    <title>Data and AI Security Consultant</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556942258</apply_url>
-    <office_location>India, Telangana, Hyderabad</office_location>
-    <region>International</region>
-    <date_posted>2026-08-07</date_posted>
-    <age_days>131</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>ashby-perplexity-977b626c-5546-42c6-95c8-4e2350ec41c9</job_id>
