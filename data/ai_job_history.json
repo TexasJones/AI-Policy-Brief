@@ -942,30 +942,29 @@
     "new_last_7_days": 78
   },
   "2026-12-18": {
-    "total": 153,
+    "total": 148,
     "by_bucket": {
-      "Legal": 46,
       "Policy": 47,
-      "Consulting": 26,
+      "Legal": 46,
+      "Consulting": 21,
       "Communications": 34
     },
     "by_company": {
+      "Anthropic": 65,
       "OpenAI": 31,
       "Scale AI": 10,
-      "Anthropic": 65,
       "ElevenLabs": 12,
       "Cohere": 9,
-      "Microsoft": 7,
+      "Microsoft": 3,
       "Mozilla": 3,
       "Perplexity": 8,
-      "PwC": 1,
       "Burson": 1,
       "Omidyar Network": 3,
       "Future of Life Institute": 3
     },
     "by_region": {
-      "US": 117,
-      "International": 36
+      "US": 115,
+      "International": 33
     },
     "new_last_7_days": 24
   }

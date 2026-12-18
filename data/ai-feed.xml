@@ -1,5 +1,19 @@
 <?xml version="1.0" ?>
-<jobs generated="2026-12-18T13:31:37Z" count="153">
+<jobs generated="2026-12-18T15:34:01Z" count="148">
+  <job>
+    <job_id>greenhouse-anthropic-5499863008</job_id>
+    <title>Policy Development, Technical AI Governance</title>
+    <company>Anthropic</company>
+    <employer_type>AI organization</employer_type>
+    <bucket>Policy</bucket>
+    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5499863008</apply_url>
+    <office_location>New York City, NY; San Francisco, CA; Washington, DC</office_location>
+    <region>US</region>
+    <date_posted>2026-12-18</date_posted>
+    <age_days>0</age_days>
+    <source>greenhouse</source>
+    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic believes AI capabilities are improving rapidly, and that AI safety policy needs to keep pace. Our Policy Development team within the Public Policy organization…</description>
+  </job>
   <job>
     <job_id>ashby-openai-36a746ab-66a6-4f3e-b164-3ca8fa9e0658</job_id>
     <title>Senior Counsel, AI Product</title>
@@ -69,20 +83,6 @@
     <age_days>2</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;About the role&lt;/h2&gt; &lt;p&gt;Anthropic's Safeguards organization builds the policies, evaluations, and enforcement systems that define and hold the limits on how Claude can be used. As more…</description>
-  </job>
-  <job>
-    <job_id>greenhouse-anthropic-5499863008</job_id>
-    <title>Policy Development, Technical AI Governance</title>
-    <company>Anthropic</company>
-    <employer_type>AI organization</employer_type>
-    <bucket>Policy</bucket>
-    <apply_url>https://job-boards.greenhouse.io/anthropic/jobs/5499863008</apply_url>
-    <office_location>New York City, NY; San Francisco, CA</office_location>
-    <region>US</region>
-    <date_posted>2026-12-16</date_posted>
-    <age_days>2</age_days>
-    <source>greenhouse</source>
-    <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic believes AI capabilities are improving rapidly, and that AI safety policy needs to keep pace. Our Policy Development team translates technical…</description>
   </job>
   <job>
     <job_id>greenhouse-anthropic-5477723008</job_id>
@@ -1191,20 +1191,6 @@
     <description>Perplexity is looking for a Design Communications Editor to build and run the external voice of Perplexity Design. We are standing up a dedicated external home for our design team alongside a steady editorial program that shows how design gets made here: the real work, the rounds, the dead ends, and the arguments behind the final decisions. Our goals are to attract the best designers in the world, hold a clear public point of view on designing with AI, and show what Perplexity Computer and Teammate can do through how our own team uses them every day. This is a hands-on, non-management…</description>
   </job>
   <job>
-    <job_id>workday-pwc-777637WD</job_id>
-    <title>Microsoft D365 ERP (F&amp;O) AI/Copilot Functional Consultant - Senior Associate</title>
-    <company>PwC</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/IL-Chicago/Microsoft-D365-ERP--F-O--AI-Copilot-Functional-Consultant---Senior-Associate_777637WD</apply_url>
-    <office_location>63 Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-12-03</date_posted>
-    <age_days>15</age_days>
-    <source>workday</source>
-    <description/>
-  </job>
-  <job>
     <job_id>greenhouse-bursonglobalcareers-5465644008</job_id>
     <title>PR Manager - Contract</title>
     <company>Burson</company>
@@ -1427,20 +1413,6 @@
     <age_days>29</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt; &lt;div&gt; &lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Mozilla Corporation is the non-profit-backed technology company that has shaped the internet for the better over the last 25 years. We make pioneering brands like Firefox, the privacy-minded web browser. Now, with more than 225 million people around the world using our products each month, we’re shaping the next 25 years of technology and helping to reclaim an internet built for people, not companies. Our work focuses on diverse areas including AI, social media,…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556657600</job_id>
-    <title>Principal Apps AI Consultant</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556657600</apply_url>
-    <office_location>India, Telangana, Hyderabad; India, Karnataka, Bangalore</office_location>
-    <region>International</region>
-    <date_posted>2026-11-19</date_posted>
-    <age_days>29</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>ashby-openai-ecb1119c-0439-4b8d-938b-851b3ed84a02</job_id>
@@ -1707,34 +1679,6 @@
     <age_days>43</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;&lt;strong&gt;About Omidyar Network (ON):&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Omidyar Network (ON) is a philanthropic organization whose mission is to bend the arc of the digital revolution toward shared power, prosperity, and possibility. Digital technology is a powerful and ubiquitous force that, harnessed wisely, makes wondrous things happen. We believe in working together to guide tech’s trajectory intentionally. Our vision is for our shared humanity to steer our digital future.&lt;/p&gt; &lt;p&gt;So far, we have committed more than $1.94 billion to initiatives that share our vision. We engage, partner with, and fund some…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557048490</job_id>
-    <title>Technology Consultant - Apps &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557048490</apply_url>
-    <office_location>Thailand, Multiple Locations, Multiple Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-11-04</date_posted>
-    <age_days>44</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557050958</job_id>
-    <title>Technology Consultant - Data &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557050958</apply_url>
-    <office_location>Singapore, Singapore, Singapore</office_location>
-    <region>International</region>
-    <date_posted>2026-11-03</date_posted>
-    <age_days>45</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>ashby-openai-8d332d03-1f38-40e3-85be-b4c99231a896</job_id>
@@ -2041,20 +1985,6 @@
     <region>International</region>
     <date_posted>2026-08-07</date_posted>
     <age_days>133</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556950493</job_id>
-    <title>Principal Consultant - Dotnet Full stack &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556950493</apply_url>
-    <office_location>India, Telangana, Hyderabad; India, Karnataka, Bangalore</office_location>
-    <region>International</region>
-    <date_posted>2026-08-06</date_posted>
-    <age_days>134</age_days>
     <source>eightfold</source>
     <description/>
   </job>
