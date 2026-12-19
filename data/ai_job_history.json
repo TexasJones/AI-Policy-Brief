@@ -940,12 +940,12 @@
     "new_last_7_days": 24
   },
   "2026-12-19": {
-    "total": 152,
+    "total": 145,
     "by_bucket": {
       "Legal": 47,
       "Policy": 47,
       "Communications": 34,
-      "Consulting": 24
+      "Consulting": 17
     },
     "by_company": {
       "Anthropic": 66,
@@ -953,7 +953,6 @@
       "Scale AI": 10,
       "ElevenLabs": 12,
       "Cohere": 9,
-      "Microsoft": 7,
       "Mozilla": 3,
       "Perplexity": 8,
       "Burson": 1,
@@ -961,8 +960,8 @@
       "Future of Life Institute": 3
     },
     "by_region": {
-      "US": 116,
-      "International": 36
+      "US": 113,
+      "International": 32
     },
     "new_last_7_days": 16
   }
