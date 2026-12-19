@@ -1,42 +1,40 @@
 {
-  "date": "2026-12-18",
-  "total_jobs": 148,
-  "new_last_7_days": 24,
+  "date": "2026-12-19",
+  "total_jobs": 152,
+  "new_last_7_days": 16,
   "by_bucket": {
+    "Legal": 47,
     "Policy": 47,
-    "Legal": 46,
-    "Consulting": 21,
-    "Communications": 34
+    "Communications": 34,
+    "Consulting": 24
   },
   "has_comparison": true,
-  "total_change": 12,
+  "total_change": -27,
   "bucket_trends": [
     {
       "bucket": "Legal",
-      "current": 46,
-      "prior": 40,
-      "change": 6
+      "current": 47,
+      "prior": 43,
+      "change": 4
     },
     {
       "bucket": "Policy",
       "current": 47,
-      "prior": 42,
-      "change": 5
-    },
-    {
-      "bucket": "Consulting",
-      "current": 21,
-      "prior": 17,
-      "change": 4
+      "prior": 44,
+      "change": 3
     },
     {
       "bucket": "Communications",
       "current": 34,
       "prior": 37,
       "change": -3
+    },
+    {
+      "bucket": "Consulting",
+      "current": 24,
+      "prior": 55,
+      "change": -31
     }
   ],
-  "new_employers": [
-    "Microsoft"
-  ]
+  "new_employers": []
 }
