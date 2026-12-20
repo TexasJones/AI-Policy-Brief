@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-19",
-  "total_jobs": 145,
+  "date": "2026-12-20",
+  "total_jobs": 148,
   "new_last_7_days": 16,
   "by_bucket": {
     "Legal": 47,
     "Policy": 47,
     "Communications": 34,
-    "Consulting": 17
+    "Consulting": 20
   },
   "has_comparison": true,
-  "total_change": -34,
+  "total_change": 0,
   "bucket_trends": [
     {
       "bucket": "Legal",
@@ -31,9 +31,9 @@
     },
     {
       "bucket": "Consulting",
-      "current": 17,
-      "prior": 55,
-      "change": -38
+      "current": 20,
+      "prior": 24,
+      "change": -4
     }
   ],
   "new_employers": []
