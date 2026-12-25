@@ -1,16 +1,22 @@
 {
-  "date": "2026-12-24",
-  "total_jobs": 139,
-  "new_last_7_days": 23,
+  "date": "2026-12-25",
+  "total_jobs": 149,
+  "new_last_7_days": 28,
   "by_bucket": {
-    "Legal": 43,
+    "Consulting": 26,
+    "Legal": 41,
     "Communications": 33,
-    "Policy": 49,
-    "Consulting": 14
+    "Policy": 49
   },
   "has_comparison": true,
-  "total_change": -6,
+  "total_change": 1,
   "bucket_trends": [
+    {
+      "bucket": "Consulting",
+      "current": 26,
+      "prior": 21,
+      "change": 5
+    },
     {
       "bucket": "Policy",
       "current": 49,
@@ -25,16 +31,12 @@
     },
     {
       "bucket": "Legal",
-      "current": 43,
-      "prior": 45,
-      "change": -2
-    },
-    {
-      "bucket": "Consulting",
-      "current": 14,
-      "prior": 19,
+      "current": 41,
+      "prior": 46,
       "change": -5
     }
   ],
-  "new_employers": []
+  "new_employers": [
+    "PwC"
+  ]
 }
