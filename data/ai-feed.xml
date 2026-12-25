@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<jobs generated="2026-12-25T13:31:31Z" count="149">
+<jobs generated="2026-12-25T16:12:33Z" count="181">
   <job>
     <job_id>workday-pwc-782346WD</job_id>
     <title>Digital &amp; AI Strategy Consultant - Manager</title>
@@ -25,6 +25,20 @@
     <region>US</region>
     <date_posted>2026-12-24</date_posted>
     <age_days>1</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00377598</job_id>
+    <title>Data &amp; AI Strategy Consultant</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Stockholm/Data---AI-Consultant_R00377598</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-12-23</date_posted>
+    <age_days>2</age_days>
     <source>workday</source>
     <description/>
   </job>
@@ -127,20 +141,6 @@
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;We are looking for a State and Local Affairs Lead to lead Anthropic's engagement with state and local governments across the Midwestern United States,…</description>
   </job>
   <job>
-    <job_id>eightfold-microsoft-1970393557135526</job_id>
-    <title>Principal Apps AI Consultant</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557135526</apply_url>
-    <office_location>India, Karnataka, Bangalore</office_location>
-    <region>International</region>
-    <date_posted>2026-12-23</date_posted>
-    <age_days>2</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
     <job_id>ashby-cohere-0ec580d5-8964-4b45-a3a9-56e55d294034</job_id>
     <title>Senior Associate, Corporate Affairs Events</title>
     <company>Cohere</company>
@@ -153,6 +153,48 @@
     <age_days>2</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00345455</job_id>
+    <title>Data &amp; AI Strategy Manager</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Brussels/Data---AI-Value-Strategy-Manager_R00345455</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-12-22</date_posted>
+    <age_days>3</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00343549</job_id>
+    <title>Data &amp; AI Strategy - Consultant</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/London/Enterprise-AI-Value-Strategist---Consultant_R00343549</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-12-22</date_posted>
+    <age_days>3</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00342344</job_id>
+    <title>Data&amp;AI Strategy Consultant - SC Cleared</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/London/Data-Ai-Strategy-Consultant_R00342344</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-12-22</date_posted>
+    <age_days>3</age_days>
+    <source>workday</source>
+    <description/>
   </job>
   <job>
     <job_id>greenhouse-anthropic-5430695008</job_id>
@@ -169,34 +211,6 @@
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic is seeking a Privacy Counsel to join our Legal team. You'll counsel on complex privacy issues and build the processes and programs that…</description>
   </job>
   <job>
-    <job_id>eightfold-microsoft-1970393557131686</job_id>
-    <title>Consultant - Azure Infra &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557131686</apply_url>
-    <office_location>India, Telangana, Hyderabad</office_location>
-    <region>International</region>
-    <date_posted>2026-12-22</date_posted>
-    <age_days>3</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557131679</job_id>
-    <title>Consultant - Dotnet Fullstack &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557131679</apply_url>
-    <office_location>India, Telangana, Hyderabad</office_location>
-    <region>International</region>
-    <date_posted>2026-12-22</date_posted>
-    <age_days>3</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
     <job_id>workday-pwc-775497WD</job_id>
     <title>Commercial AI Strategy Director</title>
     <company>PwC</company>
@@ -204,6 +218,20 @@
     <bucket>Consulting</bucket>
     <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/NY-New-York/Commercial-AI-Strategy-Director_775497WD-1</apply_url>
     <office_location>29 Locations</office_location>
+    <region>US</region>
+    <date_posted>2026-12-21</date_posted>
+    <age_days>4</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00361496</job_id>
+    <title>Enterprise AI Value Strategy Consultant / Manager / Senior Manager</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Enterprise-AI-Value-Strategy-Consultant---Manager---Senior-Manager_R00361496</apply_url>
+    <office_location/>
     <region>US</region>
     <date_posted>2026-12-21</date_posted>
     <age_days>4</age_days>
@@ -393,6 +421,20 @@
     <description>About the Team OpenAI's Legal team plays a crucial role in furthering OpenAI's mission by tackling innovative, fundamental legal issues in AI. If you're passionate about doing significant and unique work as a technology lawyer, this team is for you. The team comprises professionals from diverse fields, including technology, AI, privacy, IP, corporate, employment, tax law, regulatory, and litigation. About the Role As a member of our AI Product Counsel team, you will help shape how frontier AI moves from research into products used around the world. Working cross-functionally across OpenAI,…</description>
   </job>
   <job>
+    <job_id>workday-accenture-R00353720</job_id>
+    <title>AI &amp; Data/ Enterprise AI Value Strategist (Products- CG&amp;S)</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Copenhagen/AI---Data-CL7-Products--CG-S_R00353720</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-12-17</date_posted>
+    <age_days>8</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
     <job_id>greenhouse-scaleai-4687052005</job_id>
     <title>Frontier Data Strategist</title>
     <company>Scale AI</company>
@@ -405,6 +447,34 @@
     <age_days>8</age_days>
     <source>greenhouse</source>
     <description>&lt;p&gt;Frontier AI labs decide what direction their models need to take before the actual training starts. As a Frontier Data Strategist on Scale's Generative AI team, you'll be a trusted voice in those decisions. You'll partner with research leads and senior stakeholders at the world's leading AI labs to shape the data strategy behind their next generation of models, then design the human-data programs to deliver it.&lt;/p&gt; &lt;p&gt;You'll sit where frontier research meets Scale's product roadmap, and you'll be expected to move both. With customers, you'll own senior, technically grounded relationships,…</description>
+  </job>
+  <job>
+    <job_id>workday-pwc-778684WD</job_id>
+    <title>AI Governance Sr Associate</title>
+    <company>PwC</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Policy</bucket>
+    <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/NY-New-York/AI-Governance-Sr-Associate_778684WD</apply_url>
+    <office_location>13 Locations</office_location>
+    <region>US</region>
+    <date_posted>2026-12-16</date_posted>
+    <age_days>9</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00349837</job_id>
+    <title>Enterprise AI Value Strategy Consultant</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Barcelona-La-Rotonda/Enterprise-AI-Value-Strategy-Consultant_R00349837</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-12-16</date_posted>
+    <age_days>9</age_days>
+    <source>workday</source>
+    <description/>
   </job>
   <job>
     <job_id>greenhouse-anthropic-5511966008</job_id>
@@ -477,6 +547,20 @@
     <description>About the Team OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. The Global Affairs team works with governments, civil society, industry, and research institutions to help shape the policies and partnerships needed to achieve that mission. We build trusted relationships, bring external perspectives into OpenAI’s decisions, and help policymakers understand the capabilities, risks, and opportunities of AI. Working closely with colleagues across research, product, legal, and communications, we advance responsible AI development and deployment and help…</description>
   </job>
   <job>
+    <job_id>workday-accenture-R00377633</job_id>
+    <title>Data &amp; AI Strategy Manager</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Stockholm/Data---AI-Strategy-Manager_R00377633</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-12-15</date_posted>
+    <age_days>10</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
     <job_id>greenhouse-anthropic-5511630008</job_id>
     <title>Policy Development, Safety Practices &amp; Standards</title>
     <company>Anthropic</company>
@@ -503,6 +587,34 @@
     <age_days>10</age_days>
     <source>ashby</source>
     <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ Growth and Sequoia. We've raised $781M in funding and our last valuation was $22B - multiples of 11, always. We have expanded from voice into three main platforms: ElevenAgents…</description>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00354163</job_id>
+    <title>Enterprise AI Value Strategy Consultant (Industry &amp; Enterprise)</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Copenhagen/AI-Data-Scientist_R00354163</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-12-14</date_posted>
+    <age_days>11</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00366959</job_id>
+    <title>Enterprise AI Value Strategist - Senior Manager (All genders)</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kronberg-Campus-Kronberg-1/Enterprise-AI-Value-Strategist---Senior-Manager--All-genders-_R00366959</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-12-11</date_posted>
+    <age_days>14</age_days>
+    <source>workday</source>
+    <description/>
   </job>
   <job>
     <job_id>greenhouse-anthropic-5507996008</job_id>
@@ -1247,34 +1359,6 @@
     <description>&lt;p&gt;At Scale, we are driving the future of AI and Machine Learning across a variety of industries. As the Program Manager for Compliance, you will play a pivotal role in the continued success of Scale. Your role will be instrumental in ensuring the effective operation of our Compliance department and our GRC function, allowing us to maintain the highest standards in our industry.&lt;/p&gt; &lt;p&gt;Reporting to the Director &amp;amp; Associate General Counsel, Compliance, you will be a dedicated program manager for Scale's enterprise compliance program and the person who turns policy into practice across…</description>
   </job>
   <job>
-    <job_id>eightfold-microsoft-1970393557109140</job_id>
-    <title>Azure/AI Technology Consultant-CTJ-Poly</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557109140</apply_url>
-    <office_location>United States, Maryland, Annapolis Junction</office_location>
-    <region>US</region>
-    <date_posted>2026-12-08</date_posted>
-    <age_days>17</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557008805</job_id>
-    <title>Azure/AI Technology Consultant-CTJ-Poly</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557008805</apply_url>
-    <office_location>United States, Virginia, Reston</office_location>
-    <region>US</region>
-    <date_posted>2026-12-08</date_posted>
-    <age_days>17</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
     <job_id>greenhouse-mozilla-8356685</job_id>
     <title>AI Policy Manager</title>
     <company>Mozilla</company>
@@ -1287,6 +1371,20 @@
     <age_days>18</age_days>
     <source>greenhouse</source>
     <description>&lt;div class=&quot;gmail_default&quot; style=&quot;font-size: small;&quot;&gt; &lt;div&gt; &lt;p&gt;&lt;strong&gt;Why Mozilla?&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;a href=&quot;https://www.mozilla.org/en-US/&quot;&gt;Mozilla&lt;/a&gt; is a mission-driven portfolio of companies and organizations working together to shape an internet that serves people and the public good.&lt;/p&gt; &lt;p&gt;Currently, this portfolio includes: the Mozilla Corporation, which makes Firefox; the Mozilla Foundation, which champions our mission through philanthropic risk capital;&amp;nbsp; Thunderbird Technologies Corporation, which makes Thunderbird; Mozilla Ventures, which invests in responsible tech…</description>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00364140</job_id>
+    <title>Strategy Principal Director, Data &amp; AI Strategy - Life Sciences</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/New-York-One-Manhattan-West-Corp/Strategy-Principal-Director--Data---AI-Strategy---Life-Sciences_R00364140</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-12-04</date_posted>
+    <age_days>21</age_days>
+    <source>workday</source>
+    <description/>
   </job>
   <job>
     <job_id>ashby-perplexity-89c2706a-e39e-4731-9224-6646a753c77b</job_id>
@@ -1385,6 +1483,412 @@
     <age_days>26</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
+  </job>
+  <job>
+    <job_id>workday-pwc-773918WD</job_id>
+    <title>Digital &amp; AI Strategy Consultant - Senior Manager - Pharma, Life Sciences, Medtech Sectors</title>
+    <company>PwC</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/NY-New-York/Digital---AI-Strategy-Consultant---Senior-Manager---Pharma--Life-Sciences--Medtech-Sectors_773918WD</apply_url>
+    <office_location>7 Locations</office_location>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-pwc-773916WD</job_id>
+    <title>Digital &amp; AI Strategy Consultant - Manager - Pharma, Life Sciences, Medtech Sectors</title>
+    <company>PwC</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/NY-New-York/Digital---AI-Strategy-Consultant---Manager---Pharma--Life-Sciences--Medtech-Sectors_773916WD-1</apply_url>
+    <office_location>7 Locations</office_location>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00366204-1</job_id>
+    <title>Enterprise AI Value Strategist - Manager</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Vienna/Enterprise-AI-Value-Strategist---Manager_R00366204-1</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00366191</job_id>
+    <title>Enterprise AI Value Strategy Consultant (all genders)</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Vienna/Enterprise-AI-Value-Strategy-Consultant--all-genders-_R00366191</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00365666</job_id>
+    <title>Industry &amp; Enterprise CEO Advisory - Enterprise AI Value Strategy Consultant</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kuala-Lumpur-Exchange-106/Industry---Enterprise-CEO-Advisory---Enterprise-AI-Value-Strategy-Consultant_R00365666</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00358278</job_id>
+    <title>I&amp;P GN - SC&amp;E – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358278</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00358276</job_id>
+    <title>I&amp;P GN - SC&amp;E – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358276</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00358271</job_id>
+    <title>I&amp;P GN - SC&amp;E – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Mumbai/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358271</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00358265</job_id>
+    <title>I&amp;P GN - SC&amp;E – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358265</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00358259</job_id>
+    <title>I&amp;P GN - SC&amp;E – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358259</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00358253-1</job_id>
+    <title>I&amp;P GN - SC&amp;E – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Gurugram/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358253-1</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00358250</job_id>
+    <title>I&amp;P GN - SC&amp;E – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358250</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00358247-1</job_id>
+    <title>I&amp;P GN - SC&amp;E – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---SC-E---Consultant---Enterprise-AI-Value-Strategy-EVS_R00358247-1</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00357644</job_id>
+    <title>I&amp;P GN - Song – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357644</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00357642</job_id>
+    <title>I&amp;P GN - Song – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357642</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00357641</job_id>
+    <title>I&amp;P GN - Song – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357641</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00357639</job_id>
+    <title>I&amp;P GN - Song – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357639</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00357638</job_id>
+    <title>I&amp;P GN - Song – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357638</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00357636</job_id>
+    <title>I&amp;P GN - Song – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357636</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00357633</job_id>
+    <title>I&amp;P GN - Song – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357633</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00357380</job_id>
+    <title>I&amp;P GN - Song – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357380</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00357378</job_id>
+    <title>I&amp;P GN - Song – Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/I-P-GN---Song---Consultant---Enterprise-AI-Value-Strategy-EVS_R00357378</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00346298-1</job_id>
+    <title>Enterprise AI Value Strategy Consultant (all genders)</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Kronberg/Enterprise-AI-Value-Strategy-Consultant_R00346298-1</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00344234</job_id>
+    <title>Enterprise AI Value Strategist - Manager</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Dublin/Enterprise-AI-Value-Strategist---Manager_R00344234</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00341093</job_id>
+    <title>Enterprise AI Value Strategy Manager</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Shanghai/Enterprise-AI-Value-Strategy-Manager_R00341093</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00340654</job_id>
+    <title>AI Strategy Manager</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Sydney-International-House-3-Sussex-St/AI-Strategy-Manager_R00340654</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00339342</job_id>
+    <title>Enterprise AI Value Strategy Manager</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Vienna-Borsegebaude/Enterprise-AI-Value-Strategy-Consultant--All-genders-_R00339342</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00331611</job_id>
+    <title>#ACN I&amp;P GN - Song - Consultant - Enterprise AI Value Strategy-EVS</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Bengaluru/XMLNAME--ACN-GN---SONG---MT---Gen-AI-Led-Marketing-Reinvention-TMO----Senior-Manager_R00331611</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>workday-accenture-R00307697-1</job_id>
+    <title>Data &amp; AI Strategy Analyst / Consultant / Manager (She/He/They)</title>
+    <company>Accenture</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Warsaw/Data---AI-Strategy-Analyst---Consultant--She-He-They----ICH-Europe_R00307697-1</apply_url>
+    <office_location/>
+    <region>US</region>
+    <date_posted>2026-11-25</date_posted>
+    <age_days>30</age_days>
+    <source>workday</source>
+    <description/>
   </job>
   <job>
     <job_id>greenhouse-scaleai-4744402005</job_id>
@@ -1723,34 +2227,6 @@
     <description>&lt;p&gt;&lt;strong&gt;About Omidyar Network (ON):&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;Omidyar Network (ON) is a philanthropic organization whose mission is to bend the arc of the digital revolution toward shared power, prosperity, and possibility. Digital technology is a powerful and ubiquitous force that, harnessed wisely, makes wondrous things happen. We believe in working together to guide tech’s trajectory intentionally. Our vision is for our shared humanity to steer our digital future.&lt;/p&gt; &lt;p&gt;So far, we have committed more than $1.94 billion to initiatives that share our vision. We engage, partner with, and fund some…</description>
   </job>
   <job>
-    <job_id>eightfold-microsoft-1970393557048490</job_id>
-    <title>Technology Consultant - Apps &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557048490</apply_url>
-    <office_location>Thailand, Multiple Locations, Multiple Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-11-04</date_posted>
-    <age_days>51</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393557050958</job_id>
-    <title>Technology Consultant - Data &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557050958</apply_url>
-    <office_location>Singapore, Singapore, Singapore</office_location>
-    <region>International</region>
-    <date_posted>2026-11-03</date_posted>
-    <age_days>52</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
     <job_id>ashby-openai-e74c8ec3-3317-4fea-bb66-703dc2d55a51</job_id>
     <title>Senior Counsel, Trademark</title>
     <company>OpenAI</company>
@@ -1973,34 +2449,6 @@
     <age_days>133</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556942258</job_id>
-    <title>Data and AI Security Consultant</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556942258</apply_url>
-    <office_location>India, Telangana, Hyderabad</office_location>
-    <region>International</region>
-    <date_posted>2026-08-07</date_posted>
-    <age_days>140</age_days>
-    <source>eightfold</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>eightfold-microsoft-1970393556950493</job_id>
-    <title>Principal Consultant - Dotnet Full stack &amp; AI</title>
-    <company>Microsoft</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556950493</apply_url>
-    <office_location>India, Telangana, Hyderabad; India, Karnataka, Bangalore</office_location>
-    <region>International</region>
-    <date_posted>2026-08-06</date_posted>
-    <age_days>141</age_days>
-    <source>eightfold</source>
-    <description/>
   </job>
   <job>
     <job_id>ashby-perplexity-977b626c-5546-42c6-95c8-4e2350ec41c9</job_id>
