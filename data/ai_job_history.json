@@ -919,16 +919,16 @@
     "new_last_7_days": 30
   },
   "2026-12-26": {
-    "total": 142,
+    "total": 144,
     "by_bucket": {
-      "Consulting": 19,
-      "Legal": 41,
-      "Communications": 33,
-      "Policy": 49
+      "Legal": 44,
+      "Communications": 32,
+      "Policy": 49,
+      "Consulting": 19
     },
     "by_company": {
-      "PwC": 5,
-      "Anthropic": 69,
+      "Anthropic": 71,
+      "Microsoft": 5,
       "Cohere": 10,
       "Scale AI": 10,
       "ElevenLabs": 9,
@@ -940,9 +940,9 @@
       "Future of Life Institute": 3
     },
     "by_region": {
-      "US": 109,
-      "International": 33
+      "International": 38,
+      "US": 106
     },
-    "new_last_7_days": 20
+    "new_last_7_days": 22
   }
 }
