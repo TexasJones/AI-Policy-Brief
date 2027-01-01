@@ -908,18 +908,18 @@
     "new_last_7_days": 10
   },
   "2027-01-01": {
-    "total": 141,
+    "total": 142,
     "by_bucket": {
       "Policy": 49,
       "Legal": 44,
       "Communications": 31,
-      "Consulting": 17
+      "Consulting": 18
     },
     "by_company": {
       "Anthropic": 70,
       "Scale AI": 11,
-      "PwC": 3,
       "Cohere": 10,
+      "Microsoft": 4,
       "ElevenLabs": 9,
       "OpenAI": 22,
       "Mozilla": 3,
@@ -929,8 +929,8 @@
       "Future of Life Institute": 3
     },
     "by_region": {
-      "US": 106,
-      "International": 35
+      "US": 105,
+      "International": 37
     },
     "new_last_7_days": 10
   }

@@ -1,5 +1,5 @@
 <?xml version="1.0" ?>
-<jobs generated="2027-01-01T13:31:18Z" count="141">
+<jobs generated="2027-01-01T17:03:42Z" count="142">
   <job>
     <job_id>greenhouse-anthropic-5183053008</job_id>
     <title>Anthropic Fellows Program, The Anthropic Institute (Economics &amp; Policy)</title>
@@ -141,34 +141,6 @@
     <description>&lt;div class=&quot;content-intro&quot;&gt;&lt;h2&gt;&lt;strong&gt;About Anthropic&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems.&lt;/p&gt;&lt;/div&gt;&lt;h2&gt;&lt;strong&gt;About the role&lt;/strong&gt;&lt;/h2&gt; &lt;p&gt;Anthropic's Research Legal team advises the researchers who build and study our AI models. As Legal Program Manager, AI Model Development, you'll run…</description>
   </job>
   <job>
-    <job_id>workday-pwc-782346WD</job_id>
-    <title>Digital &amp; AI Strategy Consultant - Manager</title>
-    <company>PwC</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/NY-New-York/Digital---AI-Strategy-Consultant---Manager_782346WD</apply_url>
-    <office_location>7 Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-12-24</date_posted>
-    <age_days>8</age_days>
-    <source>workday</source>
-    <description/>
-  </job>
-  <job>
-    <job_id>workday-pwc-782343WD</job_id>
-    <title>Digital &amp; AI Strategy Consultant - Senior Associate</title>
-    <company>PwC</company>
-    <employer_type>Public affairs / policy</employer_type>
-    <bucket>Consulting</bucket>
-    <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/NY-New-York/Digital---AI-Strategy-Consultant---Senior-Associate_782343WD</apply_url>
-    <office_location>7 Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-12-24</date_posted>
-    <age_days>8</age_days>
-    <source>workday</source>
-    <description/>
-  </job>
-  <job>
     <job_id>greenhouse-anthropic-5515849008</job_id>
     <title>Lead Privacy Counsel</title>
     <company>Anthropic</company>
@@ -281,17 +253,17 @@
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
   </job>
   <job>
-    <job_id>workday-pwc-775497WD</job_id>
-    <title>Commercial AI Strategy Director</title>
-    <company>PwC</company>
+    <job_id>eightfold-microsoft-1970393557131686</job_id>
+    <title>Consultant - Azure Infra &amp; AI</title>
+    <company>Microsoft</company>
     <employer_type>Public affairs / policy</employer_type>
     <bucket>Consulting</bucket>
-    <apply_url>https://pwc.wd3.myworkdayjobs.com/en-US/US_Experienced_Careers/job/NY-New-York/Commercial-AI-Strategy-Director_775497WD-1</apply_url>
-    <office_location>29 Locations</office_location>
-    <region>US</region>
-    <date_posted>2026-12-21</date_posted>
-    <age_days>11</age_days>
-    <source>workday</source>
+    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557131686</apply_url>
+    <office_location>India, Telangana, Hyderabad</office_location>
+    <region>International</region>
+    <date_posted>2026-12-22</date_posted>
+    <age_days>10</age_days>
+    <source>eightfold</source>
     <description/>
   </job>
   <job>
@@ -1233,6 +1205,34 @@
     <description>&lt;p&gt;At Scale, we are driving the future of AI and Machine Learning across a variety of industries. As the Program Manager for Compliance, you will play a pivotal role in the continued success of Scale. Your role will be instrumental in ensuring the effective operation of our Compliance department and our GRC function, allowing us to maintain the highest standards in our industry.&lt;/p&gt; &lt;p&gt;Reporting to the Director &amp;amp; Associate General Counsel, Compliance, you will be a dedicated program manager for Scale's enterprise compliance program and the person who turns policy into practice across…</description>
   </job>
   <job>
+    <job_id>eightfold-microsoft-1970393557109140</job_id>
+    <title>Azure/AI Technology Consultant-CTJ-Poly</title>
+    <company>Microsoft</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557109140</apply_url>
+    <office_location>United States, Maryland, Annapolis Junction</office_location>
+    <region>US</region>
+    <date_posted>2026-12-08</date_posted>
+    <age_days>24</age_days>
+    <source>eightfold</source>
+    <description/>
+  </job>
+  <job>
+    <job_id>eightfold-microsoft-1970393557008805</job_id>
+    <title>Azure/AI Technology Consultant-CTJ-Poly</title>
+    <company>Microsoft</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393557008805</apply_url>
+    <office_location>United States, Virginia, Reston</office_location>
+    <region>US</region>
+    <date_posted>2026-12-08</date_posted>
+    <age_days>24</age_days>
+    <source>eightfold</source>
+    <description/>
+  </job>
+  <job>
     <job_id>greenhouse-mozilla-8356685</job_id>
     <title>AI Policy Manager</title>
     <company>Mozilla</company>
@@ -1903,6 +1903,20 @@
     <age_days>140</age_days>
     <source>ashby</source>
     <description>Who are we? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI systems. We believe that our work is instrumental to the widespread adoption of AI and we are looking for folks that want to be part of that. We obsess over what we build. Each one of us is responsible for contributing to increasing the capabilities of our models and the value they drive for our customers. Cohere is a…</description>
+  </job>
+  <job>
+    <job_id>eightfold-microsoft-1970393556942258</job_id>
+    <title>Data and AI Security Consultant</title>
+    <company>Microsoft</company>
+    <employer_type>Public affairs / policy</employer_type>
+    <bucket>Consulting</bucket>
+    <apply_url>https://apply.careers.microsoft.com/careers/job/1970393556942258</apply_url>
+    <office_location>India, Telangana, Hyderabad</office_location>
+    <region>International</region>
+    <date_posted>2026-08-07</date_posted>
+    <age_days>147</age_days>
+    <source>eightfold</source>
+    <description/>
   </job>
   <job>
     <job_id>ashby-perplexity-977b626c-5546-42c6-95c8-4e2350ec41c9</job_id>

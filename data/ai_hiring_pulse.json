@@ -1,15 +1,15 @@
 {
   "date": "2027-01-01",
-  "total_jobs": 141,
+  "total_jobs": 142,
   "new_last_7_days": 10,
   "by_bucket": {
     "Policy": 49,
     "Legal": 44,
     "Communications": 31,
-    "Consulting": 17
+    "Consulting": 18
   },
   "has_comparison": true,
-  "total_change": -40,
+  "total_change": -39,
   "bucket_trends": [
     {
       "bucket": "Legal",
@@ -31,10 +31,12 @@
     },
     {
       "bucket": "Consulting",
-      "current": 17,
+      "current": 18,
       "prior": 57,
-      "change": -40
+      "change": -39
     }
   ],
-  "new_employers": []
+  "new_employers": [
+    "Microsoft"
+  ]
 }
